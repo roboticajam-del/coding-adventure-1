@@ -1,0 +1,22 @@
+# Dependencies & Build Outputs
+node_modules/
+dist/
+release/
+*.log
+
+# Never commit secrets, keys, certificates, or local data
+.env
+.env.*
+license-keys.txt
+*.key
+*.pem
+*.pfx
+*.p12
+*.crt
+*.cer
+online-auth.json
+license.json
+app-state.json
+private-data/
+.DS_Store
+Thumbs.db
