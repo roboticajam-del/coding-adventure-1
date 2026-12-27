@@ -91,6 +91,12 @@ function getUploadsDir() {
   return dir;
 }
 
+function getAppIconPath() {
+  return app.isPackaged
+    ? path.join(process.resourcesPath, 'icon.ico')
+    : path.join(__dirname, '..', 'build', 'icon.ico');
+}
+
 async function createLicenseWindow() {
   if (licenseWindow && !licenseWindow.isDestroyed()) {
     licenseWindow.focus();
@@ -105,6 +111,7 @@ async function createLicenseWindow() {
     maximizable: false,
     center: true,
     title: 'Coding Adventure 1 — License Activation',
+    icon: getAppIconPath(),
     backgroundColor: '#0f172a',
     webPreferences: {
       preload: path.join(__dirname, 'preload.cjs'),
@@ -141,6 +148,7 @@ async function createMainWindow() {
     minHeight: 700,
     center: true,
     title: 'Coding Adventure 1',
+    icon: getAppIconPath(),
     backgroundColor: '#0f172a',
     webPreferences: {
       preload: path.join(__dirname, 'preload.cjs'),

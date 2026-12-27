@@ -2,6 +2,7 @@
 node_modules/
 dist/
 release/
+release-*/
 *.log
 
 # Never commit secrets, keys, certificates, or local data
