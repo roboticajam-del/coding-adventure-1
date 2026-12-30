@@ -1,4 +1,5 @@
 const { app, BrowserWindow, ipcMain, dialog, shell } = require('electron');
+app.commandLine.appendSwitch('autoplay-policy', 'no-user-gesture-required');
 const path = require('path');
 const fs = require('fs');
 const http = require('http');
@@ -23,6 +24,10 @@ const MIME_TYPES = {
   '.svg': 'image/svg+xml',
   '.png': 'image/png',
   '.ico': 'image/x-icon',
+  '.mp3': 'audio/mpeg',
+  '.wav': 'audio/wav',
+  '.ogg': 'audio/ogg',
+  '.woff2': 'font/woff2',
 };
 
 let localServer = null;
@@ -35,7 +40,7 @@ let isQuittingCleanly = false;
 function startStaticServer(distDir) {
   return new Promise((resolve, reject) => {
     const server = http.createServer((req, res) => {
-      const reqPath = (req.url || '/').split('?')[0];
+      const reqPath = decodeURIComponent((req.url || '/').split('?')[0]);
       const relPath = reqPath === '/' ? 'index.html' : reqPath.replace(/^\/+/, '');
       const fullPath = path.join(distDir, relPath);
       if (!fullPath.startsWith(distDir) || !fs.existsSync(fullPath) || fs.statSync(fullPath).isDirectory()) {
@@ -45,7 +50,35 @@ function startStaticServer(distDir) {
         return;
       }
       const ext = path.extname(fullPath).toLowerCase();
-      res.writeHead(200, { 'Content-Type': MIME_TYPES[ext] || 'application/octet-stream' });
+      const contentType = MIME_TYPES[ext] || 'application/octet-stream';
+      const stat = fs.statSync(fullPath);
+      const total = stat.size;
+      const range = req.headers.range;
+
+      if (range) {
+        const parts = range.replace(/bytes=/, '').split('-');
+        const start = parseInt(parts[0], 10);
+        const end = parts[1] ? parseInt(parts[1], 10) : total - 1;
+        if (Number.isNaN(start) || start >= total || end >= total || start > end) {
+          res.writeHead(416, { 'Content-Range': `bytes */${total}` });
+          res.end();
+          return;
+        }
+        res.writeHead(206, {
+          'Content-Range': `bytes ${start}-${end}/${total}`,
+          'Accept-Ranges': 'bytes',
+          'Content-Length': end - start + 1,
+          'Content-Type': contentType,
+        });
+        fs.createReadStream(fullPath, { start, end }).pipe(res);
+        return;
+      }
+
+      res.writeHead(200, {
+        'Content-Type': contentType,
+        'Content-Length': total,
+        'Accept-Ranges': 'bytes',
+      });
       fs.createReadStream(fullPath).pipe(res);
     });
     server.on('error', reject);
