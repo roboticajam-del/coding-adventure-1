@@ -1,0 +1,2306 @@
+{
+  "s01-0": {
+    "sceneKey": "s01-0",
+    "sessionId": 1,
+    "sceneIdx": 0,
+    "recordedAt": "2026-12-30T18:33:27.590Z",
+    "durationSec": 10.112,
+    "preset": "studio",
+    "appliedFilters": [
+      "High-Pass Rumble & Room-Mud Cut (85Hz / 280Hz)",
+      "FFT Noise Reduction (-25 dB floor)",
+      "Vocal Clarity & Presence EQ (+3.5dB @ 3.2kHz)",
+      "Vocal Dynamics Compressor (3.5:1)",
+      "Auto Leading/Trailing Silence Trim",
+      "Broadcast Loudness Normalization (-16 LUFS)"
+    ]
+  },
+  "s01-1": {
+    "sceneKey": "s01-1",
+    "sessionId": 1,
+    "sceneIdx": 1,
+    "recordedAt": "2026-12-30T18:33:27.590Z",
+    "durationSec": 10.286,
+    "preset": "studio",
+    "appliedFilters": [
+      "High-Pass Rumble & Room-Mud Cut (85Hz / 280Hz)",
+      "FFT Noise Reduction (-25 dB floor)",
+      "Vocal Clarity & Presence EQ (+3.5dB @ 3.2kHz)",
+      "Vocal Dynamics Compressor (3.5:1)",
+      "Auto Leading/Trailing Silence Trim",
+      "Broadcast Loudness Normalization (-16 LUFS)"
+    ]
+  },
+  "s01-2": {
+    "sceneKey": "s01-2",
+    "sessionId": 1,
+    "sceneIdx": 2,
+    "recordedAt": "2026-12-30T18:33:27.590Z",
+    "durationSec": 10.914,
+    "preset": "studio",
+    "appliedFilters": [
+      "High-Pass Rumble & Room-Mud Cut (85Hz / 280Hz)",
+      "FFT Noise Reduction (-25 dB floor)",
+      "Vocal Clarity & Presence EQ (+3.5dB @ 3.2kHz)",
+      "Vocal Dynamics Compressor (3.5:1)",
+      "Auto Leading/Trailing Silence Trim",
+      "Broadcast Loudness Normalization (-16 LUFS)"
+    ]
+  },
+  "s01-3": {
+    "sceneKey": "s01-3",
+    "sessionId": 1,
+    "sceneIdx": 3,
+    "recordedAt": "2026-12-30T18:33:27.590Z",
+    "durationSec": 10.18,
+    "preset": "studio",
+    "appliedFilters": [
+      "High-Pass Rumble & Room-Mud Cut (85Hz / 280Hz)",
+      "FFT Noise Reduction (-25 dB floor)",
+      "Vocal Clarity & Presence EQ (+3.5dB @ 3.2kHz)",
+      "Vocal Dynamics Compressor (3.5:1)",
+      "Auto Leading/Trailing Silence Trim",
+      "Broadcast Loudness Normalization (-16 LUFS)"
+    ]
+  },
+  "s02-0": {
+    "sceneKey": "s02-0",
+    "sessionId": 2,
+    "sceneIdx": 0,
+    "recordedAt": "2026-12-30T18:33:27.590Z",
+    "durationSec": 10.953,
+    "preset": "studio",
+    "appliedFilters": [
+      "High-Pass Rumble & Room-Mud Cut (85Hz / 280Hz)",
+      "FFT Noise Reduction (-25 dB floor)",
+      "Vocal Clarity & Presence EQ (+3.5dB @ 3.2kHz)",
+      "Vocal Dynamics Compressor (3.5:1)",
+      "Auto Leading/Trailing Silence Trim",
+      "Broadcast Loudness Normalization (-16 LUFS)"
+    ]
+  },
+  "s02-1": {
+    "sceneKey": "s02-1",
+    "sessionId": 2,
+    "sceneIdx": 1,
+    "recordedAt": "2026-12-30T18:33:27.590Z",
+    "durationSec": 9.004,
+    "preset": "studio",
+    "appliedFilters": [
+      "High-Pass Rumble & Room-Mud Cut (85Hz / 280Hz)",
+      "FFT Noise Reduction (-25 dB floor)",
+      "Vocal Clarity & Presence EQ (+3.5dB @ 3.2kHz)",
+      "Vocal Dynamics Compressor (3.5:1)",
+      "Auto Leading/Trailing Silence Trim",
+      "Broadcast Loudness Normalization (-16 LUFS)"
+    ]
+  },
+  "s02-2": {
+    "sceneKey": "s02-2",
+    "sessionId": 2,
+    "sceneIdx": 2,
+    "recordedAt": "2026-12-30T18:33:27.590Z",
+    "durationSec": 9.77,
+    "preset": "studio",
+    "appliedFilters": [
+      "High-Pass Rumble & Room-Mud Cut (85Hz / 280Hz)",
+      "FFT Noise Reduction (-25 dB floor)",
+      "Vocal Clarity & Presence EQ (+3.5dB @ 3.2kHz)",
+      "Vocal Dynamics Compressor (3.5:1)",
+      "Auto Leading/Trailing Silence Trim",
+      "Broadcast Loudness Normalization (-16 LUFS)"
+    ]
+  },
+  "s02-3": {
+    "sceneKey": "s02-3",
+    "sessionId": 2,
+    "sceneIdx": 3,
+    "recordedAt": "2026-12-30T18:33:27.590Z",
+    "durationSec": 9.159,
+    "preset": "studio",
+    "appliedFilters": [
+      "High-Pass Rumble & Room-Mud Cut (85Hz / 280Hz)",
+      "FFT Noise Reduction (-25 dB floor)",
+      "Vocal Clarity & Presence EQ (+3.5dB @ 3.2kHz)",
+      "Vocal Dynamics Compressor (3.5:1)",
+      "Auto Leading/Trailing Silence Trim",
+      "Broadcast Loudness Normalization (-16 LUFS)"
+    ]
+  },
+  "s03-0": {
+    "sceneKey": "s03-0",
+    "sessionId": 3,
+    "sceneIdx": 0,
+    "recordedAt": "2026-12-30T18:33:27.590Z",
+    "durationSec": 9.636,
+    "preset": "studio",
+    "appliedFilters": [
+      "High-Pass Rumble & Room-Mud Cut (85Hz / 280Hz)",
+      "FFT Noise Reduction (-25 dB floor)",
+      "Vocal Clarity & Presence EQ (+3.5dB @ 3.2kHz)",
+      "Vocal Dynamics Compressor (3.5:1)",
+      "Auto Leading/Trailing Silence Trim",
+      "Broadcast Loudness Normalization (-16 LUFS)"
+    ]
+  },
+  "s03-1": {
+    "sceneKey": "s03-1",
+    "sessionId": 3,
+    "sceneIdx": 1,
+    "recordedAt": "2026-12-30T18:33:27.590Z",
+    "durationSec": 8.476,
+    "preset": "studio",
+    "appliedFilters": [
+      "High-Pass Rumble & Room-Mud Cut (85Hz / 280Hz)",
+      "FFT Noise Reduction (-25 dB floor)",
+      "Vocal Clarity & Presence EQ (+3.5dB @ 3.2kHz)",
+      "Vocal Dynamics Compressor (3.5:1)",
+      "Auto Leading/Trailing Silence Trim",
+      "Broadcast Loudness Normalization (-16 LUFS)"
+    ]
+  },
+  "s03-2": {
+    "sceneKey": "s03-2",
+    "sessionId": 3,
+    "sceneIdx": 2,
+    "recordedAt": "2026-12-30T18:33:27.590Z",
+    "durationSec": 9.579,
+    "preset": "studio",
+    "appliedFilters": [
+      "High-Pass Rumble & Room-Mud Cut (85Hz / 280Hz)",
+      "FFT Noise Reduction (-25 dB floor)",
+      "Vocal Clarity & Presence EQ (+3.5dB @ 3.2kHz)",
+      "Vocal Dynamics Compressor (3.5:1)",
+      "Auto Leading/Trailing Silence Trim",
+      "Broadcast Loudness Normalization (-16 LUFS)"
+    ]
+  },
+  "s03-3": {
+    "sceneKey": "s03-3",
+    "sessionId": 3,
+    "sceneIdx": 3,
+    "recordedAt": "2026-12-30T18:33:27.590Z",
+    "durationSec": 8.394,
+    "preset": "studio",
+    "appliedFilters": [
+      "High-Pass Rumble & Room-Mud Cut (85Hz / 280Hz)",
+      "FFT Noise Reduction (-25 dB floor)",
+      "Vocal Clarity & Presence EQ (+3.5dB @ 3.2kHz)",
+      "Vocal Dynamics Compressor (3.5:1)",
+      "Auto Leading/Trailing Silence Trim",
+      "Broadcast Loudness Normalization (-16 LUFS)"
+    ]
+  },
+  "s04-0": {
+    "sceneKey": "s04-0",
+    "sessionId": 4,
+    "sceneIdx": 0,
+    "recordedAt": "2026-12-30T18:33:27.590Z",
+    "durationSec": 9.711,
+    "preset": "studio",
+    "appliedFilters": [
+      "High-Pass Rumble & Room-Mud Cut (85Hz / 280Hz)",
+      "FFT Noise Reduction (-25 dB floor)",
+      "Vocal Clarity & Presence EQ (+3.5dB @ 3.2kHz)",
+      "Vocal Dynamics Compressor (3.5:1)",
+      "Auto Leading/Trailing Silence Trim",
+      "Broadcast Loudness Normalization (-16 LUFS)"
+    ]
+  },
+  "s04-1": {
+    "sceneKey": "s04-1",
+    "sessionId": 4,
+    "sceneIdx": 1,
+    "recordedAt": "2026-12-30T18:33:27.590Z",
+    "durationSec": 13.163,
+    "preset": "studio",
+    "appliedFilters": [
+      "High-Pass Rumble & Room-Mud Cut (85Hz / 280Hz)",
+      "FFT Noise Reduction (-25 dB floor)",
+      "Vocal Clarity & Presence EQ (+3.5dB @ 3.2kHz)",
+      "Vocal Dynamics Compressor (3.5:1)",
+      "Auto Leading/Trailing Silence Trim",
+      "Broadcast Loudness Normalization (-16 LUFS)"
+    ]
+  },
+  "s04-2": {
+    "sceneKey": "s04-2",
+    "sessionId": 4,
+    "sceneIdx": 2,
+    "recordedAt": "2026-12-30T18:33:27.590Z",
+    "durationSec": 9.302,
+    "preset": "studio",
+    "appliedFilters": [
+      "High-Pass Rumble & Room-Mud Cut (85Hz / 280Hz)",
+      "FFT Noise Reduction (-25 dB floor)",
+      "Vocal Clarity & Presence EQ (+3.5dB @ 3.2kHz)",
+      "Vocal Dynamics Compressor (3.5:1)",
+      "Auto Leading/Trailing Silence Trim",
+      "Broadcast Loudness Normalization (-16 LUFS)"
+    ]
+  },
+  "s04-3": {
+    "sceneKey": "s04-3",
+    "sessionId": 4,
+    "sceneIdx": 3,
+    "recordedAt": "2026-12-30T18:33:27.590Z",
+    "durationSec": 9.359,
+    "preset": "studio",
+    "appliedFilters": [
+      "High-Pass Rumble & Room-Mud Cut (85Hz / 280Hz)",
+      "FFT Noise Reduction (-25 dB floor)",
+      "Vocal Clarity & Presence EQ (+3.5dB @ 3.2kHz)",
+      "Vocal Dynamics Compressor (3.5:1)",
+      "Auto Leading/Trailing Silence Trim",
+      "Broadcast Loudness Normalization (-16 LUFS)"
+    ]
+  },
+  "s05-0": {
+    "sceneKey": "s05-0",
+    "sessionId": 5,
+    "sceneIdx": 0,
+    "recordedAt": "2026-12-30T18:33:27.590Z",
+    "durationSec": 10.243,
+    "preset": "studio",
+    "appliedFilters": [
+      "High-Pass Rumble & Room-Mud Cut (85Hz / 280Hz)",
+      "FFT Noise Reduction (-25 dB floor)",
+      "Vocal Clarity & Presence EQ (+3.5dB @ 3.2kHz)",
+      "Vocal Dynamics Compressor (3.5:1)",
+      "Auto Leading/Trailing Silence Trim",
+      "Broadcast Loudness Normalization (-16 LUFS)"
+    ]
+  },
+  "s05-1": {
+    "sceneKey": "s05-1",
+    "sessionId": 5,
+    "sceneIdx": 1,
+    "recordedAt": "2026-12-30T18:33:27.590Z",
+    "durationSec": 10.197,
+    "preset": "studio",
+    "appliedFilters": [
+      "High-Pass Rumble & Room-Mud Cut (85Hz / 280Hz)",
+      "FFT Noise Reduction (-25 dB floor)",
+      "Vocal Clarity & Presence EQ (+3.5dB @ 3.2kHz)",
+      "Vocal Dynamics Compressor (3.5:1)",
+      "Auto Leading/Trailing Silence Trim",
+      "Broadcast Loudness Normalization (-16 LUFS)"
+    ]
+  },
+  "s05-2": {
+    "sceneKey": "s05-2",
+    "sessionId": 5,
+    "sceneIdx": 2,
+    "recordedAt": "2026-12-30T18:33:27.590Z",
+    "durationSec": 9.827,
+    "preset": "studio",
+    "appliedFilters": [
+      "High-Pass Rumble & Room-Mud Cut (85Hz / 280Hz)",
+      "FFT Noise Reduction (-25 dB floor)",
+      "Vocal Clarity & Presence EQ (+3.5dB @ 3.2kHz)",
+      "Vocal Dynamics Compressor (3.5:1)",
+      "Auto Leading/Trailing Silence Trim",
+      "Broadcast Loudness Normalization (-16 LUFS)"
+    ]
+  },
+  "s05-3": {
+    "sceneKey": "s05-3",
+    "sessionId": 5,
+    "sceneIdx": 3,
+    "recordedAt": "2026-12-30T18:33:27.590Z",
+    "durationSec": 8.694,
+    "preset": "studio",
+    "appliedFilters": [
+      "High-Pass Rumble & Room-Mud Cut (85Hz / 280Hz)",
+      "FFT Noise Reduction (-25 dB floor)",
+      "Vocal Clarity & Presence EQ (+3.5dB @ 3.2kHz)",
+      "Vocal Dynamics Compressor (3.5:1)",
+      "Auto Leading/Trailing Silence Trim",
+      "Broadcast Loudness Normalization (-16 LUFS)"
+    ]
+  },
+  "s06-0": {
+    "sceneKey": "s06-0",
+    "sessionId": 6,
+    "sceneIdx": 0,
+    "recordedAt": "2026-12-30T18:33:27.590Z",
+    "durationSec": 10.705,
+    "preset": "studio",
+    "appliedFilters": [
+      "High-Pass Rumble & Room-Mud Cut (85Hz / 280Hz)",
+      "FFT Noise Reduction (-25 dB floor)",
+      "Vocal Clarity & Presence EQ (+3.5dB @ 3.2kHz)",
+      "Vocal Dynamics Compressor (3.5:1)",
+      "Auto Leading/Trailing Silence Trim",
+      "Broadcast Loudness Normalization (-16 LUFS)"
+    ]
+  },
+  "s06-1": {
+    "sceneKey": "s06-1",
+    "sessionId": 6,
+    "sceneIdx": 1,
+    "recordedAt": "2026-12-30T18:33:27.590Z",
+    "durationSec": 9.836,
+    "preset": "studio",
+    "appliedFilters": [
+      "High-Pass Rumble & Room-Mud Cut (85Hz / 280Hz)",
+      "FFT Noise Reduction (-25 dB floor)",
+      "Vocal Clarity & Presence EQ (+3.5dB @ 3.2kHz)",
+      "Vocal Dynamics Compressor (3.5:1)",
+      "Auto Leading/Trailing Silence Trim",
+      "Broadcast Loudness Normalization (-16 LUFS)"
+    ]
+  },
+  "s06-2": {
+    "sceneKey": "s06-2",
+    "sessionId": 6,
+    "sceneIdx": 2,
+    "recordedAt": "2026-12-30T18:33:27.590Z",
+    "durationSec": 10.357,
+    "preset": "studio",
+    "appliedFilters": [
+      "High-Pass Rumble & Room-Mud Cut (85Hz / 280Hz)",
+      "FFT Noise Reduction (-25 dB floor)",
+      "Vocal Clarity & Presence EQ (+3.5dB @ 3.2kHz)",
+      "Vocal Dynamics Compressor (3.5:1)",
+      "Auto Leading/Trailing Silence Trim",
+      "Broadcast Loudness Normalization (-16 LUFS)"
+    ]
+  },
+  "s06-3": {
+    "sceneKey": "s06-3",
+    "sessionId": 6,
+    "sceneIdx": 3,
+    "recordedAt": "2026-12-30T18:33:27.590Z",
+    "durationSec": 8.641,
+    "preset": "studio",
+    "appliedFilters": [
+      "High-Pass Rumble & Room-Mud Cut (85Hz / 280Hz)",
+      "FFT Noise Reduction (-25 dB floor)",
+      "Vocal Clarity & Presence EQ (+3.5dB @ 3.2kHz)",
+      "Vocal Dynamics Compressor (3.5:1)",
+      "Auto Leading/Trailing Silence Trim",
+      "Broadcast Loudness Normalization (-16 LUFS)"
+    ]
+  },
+  "s07-0": {
+    "sceneKey": "s07-0",
+    "sessionId": 7,
+    "sceneIdx": 0,
+    "recordedAt": "2026-12-30T18:33:27.590Z",
+    "durationSec": 8.977,
+    "preset": "studio",
+    "appliedFilters": [
+      "High-Pass Rumble & Room-Mud Cut (85Hz / 280Hz)",
+      "FFT Noise Reduction (-25 dB floor)",
+      "Vocal Clarity & Presence EQ (+3.5dB @ 3.2kHz)",
+      "Vocal Dynamics Compressor (3.5:1)",
+      "Auto Leading/Trailing Silence Trim",
+      "Broadcast Loudness Normalization (-16 LUFS)"
+    ]
+  },
+  "s07-1": {
+    "sceneKey": "s07-1",
+    "sessionId": 7,
+    "sceneIdx": 1,
+    "recordedAt": "2026-12-30T18:33:27.590Z",
+    "durationSec": 9.918,
+    "preset": "studio",
+    "appliedFilters": [
+      "High-Pass Rumble & Room-Mud Cut (85Hz / 280Hz)",
+      "FFT Noise Reduction (-25 dB floor)",
+      "Vocal Clarity & Presence EQ (+3.5dB @ 3.2kHz)",
+      "Vocal Dynamics Compressor (3.5:1)",
+      "Auto Leading/Trailing Silence Trim",
+      "Broadcast Loudness Normalization (-16 LUFS)"
+    ]
+  },
+  "s07-2": {
+    "sceneKey": "s07-2",
+    "sessionId": 7,
+    "sceneIdx": 2,
+    "recordedAt": "2026-12-30T18:33:27.590Z",
+    "durationSec": 8.366,
+    "preset": "studio",
+    "appliedFilters": [
+      "High-Pass Rumble & Room-Mud Cut (85Hz / 280Hz)",
+      "FFT Noise Reduction (-25 dB floor)",
+      "Vocal Clarity & Presence EQ (+3.5dB @ 3.2kHz)",
+      "Vocal Dynamics Compressor (3.5:1)",
+      "Auto Leading/Trailing Silence Trim",
+      "Broadcast Loudness Normalization (-16 LUFS)"
+    ]
+  },
+  "s07-3": {
+    "sceneKey": "s07-3",
+    "sessionId": 7,
+    "sceneIdx": 3,
+    "recordedAt": "2026-12-30T18:33:27.590Z",
+    "durationSec": 7.093,
+    "preset": "studio",
+    "appliedFilters": [
+      "High-Pass Rumble & Room-Mud Cut (85Hz / 280Hz)",
+      "FFT Noise Reduction (-25 dB floor)",
+      "Vocal Clarity & Presence EQ (+3.5dB @ 3.2kHz)",
+      "Vocal Dynamics Compressor (3.5:1)",
+      "Auto Leading/Trailing Silence Trim",
+      "Broadcast Loudness Normalization (-16 LUFS)"
+    ]
+  },
+  "s08-0": {
+    "sceneKey": "s08-0",
+    "sessionId": 8,
+    "sceneIdx": 0,
+    "recordedAt": "2026-12-30T18:33:27.590Z",
+    "durationSec": 8.566,
+    "preset": "studio",
+    "appliedFilters": [
+      "High-Pass Rumble & Room-Mud Cut (85Hz / 280Hz)",
+      "FFT Noise Reduction (-25 dB floor)",
+      "Vocal Clarity & Presence EQ (+3.5dB @ 3.2kHz)",
+      "Vocal Dynamics Compressor (3.5:1)",
+      "Auto Leading/Trailing Silence Trim",
+      "Broadcast Loudness Normalization (-16 LUFS)"
+    ]
+  },
+  "s08-1": {
+    "sceneKey": "s08-1",
+    "sessionId": 8,
+    "sceneIdx": 1,
+    "recordedAt": "2026-12-30T18:33:27.590Z",
+    "durationSec": 8.989,
+    "preset": "studio",
+    "appliedFilters": [
+      "High-Pass Rumble & Room-Mud Cut (85Hz / 280Hz)",
+      "FFT Noise Reduction (-25 dB floor)",
+      "Vocal Clarity & Presence EQ (+3.5dB @ 3.2kHz)",
+      "Vocal Dynamics Compressor (3.5:1)",
+      "Auto Leading/Trailing Silence Trim",
+      "Broadcast Loudness Normalization (-16 LUFS)"
+    ]
+  },
+  "s08-2": {
+    "sceneKey": "s08-2",
+    "sessionId": 8,
+    "sceneIdx": 2,
+    "recordedAt": "2026-12-30T18:33:27.590Z",
+    "durationSec": 9.23,
+    "preset": "studio",
+    "appliedFilters": [
+      "High-Pass Rumble & Room-Mud Cut (85Hz / 280Hz)",
+      "FFT Noise Reduction (-25 dB floor)",
+      "Vocal Clarity & Presence EQ (+3.5dB @ 3.2kHz)",
+      "Vocal Dynamics Compressor (3.5:1)",
+      "Auto Leading/Trailing Silence Trim",
+      "Broadcast Loudness Normalization (-16 LUFS)"
+    ]
+  },
+  "s08-3": {
+    "sceneKey": "s08-3",
+    "sessionId": 8,
+    "sceneIdx": 3,
+    "recordedAt": "2026-12-30T18:33:27.590Z",
+    "durationSec": 8.283,
+    "preset": "studio",
+    "appliedFilters": [
+      "High-Pass Rumble & Room-Mud Cut (85Hz / 280Hz)",
+      "FFT Noise Reduction (-25 dB floor)",
+      "Vocal Clarity & Presence EQ (+3.5dB @ 3.2kHz)",
+      "Vocal Dynamics Compressor (3.5:1)",
+      "Auto Leading/Trailing Silence Trim",
+      "Broadcast Loudness Normalization (-16 LUFS)"
+    ]
+  },
+  "s09-0": {
+    "sceneKey": "s09-0",
+    "sessionId": 9,
+    "sceneIdx": 0,
+    "recordedAt": "2026-12-30T18:33:27.590Z",
+    "durationSec": 9.008,
+    "preset": "studio",
+    "appliedFilters": [
+      "High-Pass Rumble & Room-Mud Cut (85Hz / 280Hz)",
+      "FFT Noise Reduction (-25 dB floor)",
+      "Vocal Clarity & Presence EQ (+3.5dB @ 3.2kHz)",
+      "Vocal Dynamics Compressor (3.5:1)",
+      "Auto Leading/Trailing Silence Trim",
+      "Broadcast Loudness Normalization (-16 LUFS)"
+    ]
+  },
+  "s09-1": {
+    "sceneKey": "s09-1",
+    "sessionId": 9,
+    "sceneIdx": 1,
+    "recordedAt": "2026-12-30T18:33:27.590Z",
+    "durationSec": 9.642,
+    "preset": "studio",
+    "appliedFilters": [
+      "High-Pass Rumble & Room-Mud Cut (85Hz / 280Hz)",
+      "FFT Noise Reduction (-25 dB floor)",
+      "Vocal Clarity & Presence EQ (+3.5dB @ 3.2kHz)",
+      "Vocal Dynamics Compressor (3.5:1)",
+      "Auto Leading/Trailing Silence Trim",
+      "Broadcast Loudness Normalization (-16 LUFS)"
+    ]
+  },
+  "s09-2": {
+    "sceneKey": "s09-2",
+    "sessionId": 9,
+    "sceneIdx": 2,
+    "recordedAt": "2026-12-30T18:33:27.590Z",
+    "durationSec": 11.618,
+    "preset": "studio",
+    "appliedFilters": [
+      "High-Pass Rumble & Room-Mud Cut (85Hz / 280Hz)",
+      "FFT Noise Reduction (-25 dB floor)",
+      "Vocal Clarity & Presence EQ (+3.5dB @ 3.2kHz)",
+      "Vocal Dynamics Compressor (3.5:1)",
+      "Auto Leading/Trailing Silence Trim",
+      "Broadcast Loudness Normalization (-16 LUFS)"
+    ]
+  },
+  "s09-3": {
+    "sceneKey": "s09-3",
+    "sessionId": 9,
+    "sceneIdx": 3,
+    "recordedAt": "2026-12-30T18:33:27.590Z",
+    "durationSec": 7.459,
+    "preset": "studio",
+    "appliedFilters": [
+      "High-Pass Rumble & Room-Mud Cut (85Hz / 280Hz)",
+      "FFT Noise Reduction (-25 dB floor)",
+      "Vocal Clarity & Presence EQ (+3.5dB @ 3.2kHz)",
+      "Vocal Dynamics Compressor (3.5:1)",
+      "Auto Leading/Trailing Silence Trim",
+      "Broadcast Loudness Normalization (-16 LUFS)"
+    ]
+  },
+  "s10-0": {
+    "sceneKey": "s10-0",
+    "sessionId": 10,
+    "sceneIdx": 0,
+    "recordedAt": "2026-12-30T18:33:27.590Z",
+    "durationSec": 9.443,
+    "preset": "studio",
+    "appliedFilters": [
+      "High-Pass Rumble & Room-Mud Cut (85Hz / 280Hz)",
+      "FFT Noise Reduction (-25 dB floor)",
+      "Vocal Clarity & Presence EQ (+3.5dB @ 3.2kHz)",
+      "Vocal Dynamics Compressor (3.5:1)",
+      "Auto Leading/Trailing Silence Trim",
+      "Broadcast Loudness Normalization (-16 LUFS)"
+    ]
+  },
+  "s10-1": {
+    "sceneKey": "s10-1",
+    "sessionId": 10,
+    "sceneIdx": 1,
+    "recordedAt": "2026-12-30T18:33:27.590Z",
+    "durationSec": 10.953,
+    "preset": "studio",
+    "appliedFilters": [
+      "High-Pass Rumble & Room-Mud Cut (85Hz / 280Hz)",
+      "FFT Noise Reduction (-25 dB floor)",
+      "Vocal Clarity & Presence EQ (+3.5dB @ 3.2kHz)",
+      "Vocal Dynamics Compressor (3.5:1)",
+      "Auto Leading/Trailing Silence Trim",
+      "Broadcast Loudness Normalization (-16 LUFS)"
+    ]
+  },
+  "s10-2": {
+    "sceneKey": "s10-2",
+    "sessionId": 10,
+    "sceneIdx": 2,
+    "recordedAt": "2026-12-30T18:33:27.590Z",
+    "durationSec": 9.614,
+    "preset": "studio",
+    "appliedFilters": [
+      "High-Pass Rumble & Room-Mud Cut (85Hz / 280Hz)",
+      "FFT Noise Reduction (-25 dB floor)",
+      "Vocal Clarity & Presence EQ (+3.5dB @ 3.2kHz)",
+      "Vocal Dynamics Compressor (3.5:1)",
+      "Auto Leading/Trailing Silence Trim",
+      "Broadcast Loudness Normalization (-16 LUFS)"
+    ]
+  },
+  "s10-3": {
+    "sceneKey": "s10-3",
+    "sessionId": 10,
+    "sceneIdx": 3,
+    "recordedAt": "2026-12-30T18:33:27.590Z",
+    "durationSec": 10.17,
+    "preset": "studio",
+    "appliedFilters": [
+      "High-Pass Rumble & Room-Mud Cut (85Hz / 280Hz)",
+      "FFT Noise Reduction (-25 dB floor)",
+      "Vocal Clarity & Presence EQ (+3.5dB @ 3.2kHz)",
+      "Vocal Dynamics Compressor (3.5:1)",
+      "Auto Leading/Trailing Silence Trim",
+      "Broadcast Loudness Normalization (-16 LUFS)"
+    ]
+  },
+  "s11-0": {
+    "sceneKey": "s11-0",
+    "sessionId": 11,
+    "sceneIdx": 0,
+    "recordedAt": "2026-12-30T18:33:27.590Z",
+    "durationSec": 9.31,
+    "preset": "studio",
+    "appliedFilters": [
+      "High-Pass Rumble & Room-Mud Cut (85Hz / 280Hz)",
+      "FFT Noise Reduction (-25 dB floor)",
+      "Vocal Clarity & Presence EQ (+3.5dB @ 3.2kHz)",
+      "Vocal Dynamics Compressor (3.5:1)",
+      "Auto Leading/Trailing Silence Trim",
+      "Broadcast Loudness Normalization (-16 LUFS)"
+    ]
+  },
+  "s11-1": {
+    "sceneKey": "s11-1",
+    "sessionId": 11,
+    "sceneIdx": 1,
+    "recordedAt": "2026-12-30T18:33:27.590Z",
+    "durationSec": 8.093,
+    "preset": "studio",
+    "appliedFilters": [
+      "High-Pass Rumble & Room-Mud Cut (85Hz / 280Hz)",
+      "FFT Noise Reduction (-25 dB floor)",
+      "Vocal Clarity & Presence EQ (+3.5dB @ 3.2kHz)",
+      "Vocal Dynamics Compressor (3.5:1)",
+      "Auto Leading/Trailing Silence Trim",
+      "Broadcast Loudness Normalization (-16 LUFS)"
+    ]
+  },
+  "s11-2": {
+    "sceneKey": "s11-2",
+    "sessionId": 11,
+    "sceneIdx": 2,
+    "recordedAt": "2026-12-30T18:33:27.590Z",
+    "durationSec": 9.822,
+    "preset": "studio",
+    "appliedFilters": [
+      "High-Pass Rumble & Room-Mud Cut (85Hz / 280Hz)",
+      "FFT Noise Reduction (-25 dB floor)",
+      "Vocal Clarity & Presence EQ (+3.5dB @ 3.2kHz)",
+      "Vocal Dynamics Compressor (3.5:1)",
+      "Auto Leading/Trailing Silence Trim",
+      "Broadcast Loudness Normalization (-16 LUFS)"
+    ]
+  },
+  "s11-3": {
+    "sceneKey": "s11-3",
+    "sessionId": 11,
+    "sceneIdx": 3,
+    "recordedAt": "2026-12-30T18:33:27.590Z",
+    "durationSec": 7.351,
+    "preset": "studio",
+    "appliedFilters": [
+      "High-Pass Rumble & Room-Mud Cut (85Hz / 280Hz)",
+      "FFT Noise Reduction (-25 dB floor)",
+      "Vocal Clarity & Presence EQ (+3.5dB @ 3.2kHz)",
+      "Vocal Dynamics Compressor (3.5:1)",
+      "Auto Leading/Trailing Silence Trim",
+      "Broadcast Loudness Normalization (-16 LUFS)"
+    ]
+  },
+  "s12-0": {
+    "sceneKey": "s12-0",
+    "sessionId": 12,
+    "sceneIdx": 0,
+    "recordedAt": "2026-12-30T18:33:27.590Z",
+    "durationSec": 9.74,
+    "preset": "studio",
+    "appliedFilters": [
+      "High-Pass Rumble & Room-Mud Cut (85Hz / 280Hz)",
+      "FFT Noise Reduction (-25 dB floor)",
+      "Vocal Clarity & Presence EQ (+3.5dB @ 3.2kHz)",
+      "Vocal Dynamics Compressor (3.5:1)",
+      "Auto Leading/Trailing Silence Trim",
+      "Broadcast Loudness Normalization (-16 LUFS)"
+    ]
+  },
+  "s12-1": {
+    "sceneKey": "s12-1",
+    "sessionId": 12,
+    "sceneIdx": 1,
+    "recordedAt": "2026-12-30T18:33:27.590Z",
+    "durationSec": 9.911,
+    "preset": "studio",
+    "appliedFilters": [
+      "High-Pass Rumble & Room-Mud Cut (85Hz / 280Hz)",
+      "FFT Noise Reduction (-25 dB floor)",
+      "Vocal Clarity & Presence EQ (+3.5dB @ 3.2kHz)",
+      "Vocal Dynamics Compressor (3.5:1)",
+      "Auto Leading/Trailing Silence Trim",
+      "Broadcast Loudness Normalization (-16 LUFS)"
+    ]
+  },
+  "s12-2": {
+    "sceneKey": "s12-2",
+    "sessionId": 12,
+    "sceneIdx": 2,
+    "recordedAt": "2026-12-30T18:33:27.590Z",
+    "durationSec": 9.159,
+    "preset": "studio",
+    "appliedFilters": [
+      "High-Pass Rumble & Room-Mud Cut (85Hz / 280Hz)",
+      "FFT Noise Reduction (-25 dB floor)",
+      "Vocal Clarity & Presence EQ (+3.5dB @ 3.2kHz)",
+      "Vocal Dynamics Compressor (3.5:1)",
+      "Auto Leading/Trailing Silence Trim",
+      "Broadcast Loudness Normalization (-16 LUFS)"
+    ]
+  },
+  "s12-3": {
+    "sceneKey": "s12-3",
+    "sessionId": 12,
+    "sceneIdx": 3,
+    "recordedAt": "2026-12-30T18:33:27.590Z",
+    "durationSec": 7.755,
+    "preset": "studio",
+    "appliedFilters": [
+      "High-Pass Rumble & Room-Mud Cut (85Hz / 280Hz)",
+      "FFT Noise Reduction (-25 dB floor)",
+      "Vocal Clarity & Presence EQ (+3.5dB @ 3.2kHz)",
+      "Vocal Dynamics Compressor (3.5:1)",
+      "Auto Leading/Trailing Silence Trim",
+      "Broadcast Loudness Normalization (-16 LUFS)"
+    ]
+  },
+  "s13-0": {
+    "sceneKey": "s13-0",
+    "sessionId": 13,
+    "sceneIdx": 0,
+    "recordedAt": "2026-12-30T18:33:27.590Z",
+    "durationSec": 7.767,
+    "preset": "studio",
+    "appliedFilters": [
+      "High-Pass Rumble & Room-Mud Cut (85Hz / 280Hz)",
+      "FFT Noise Reduction (-25 dB floor)",
+      "Vocal Clarity & Presence EQ (+3.5dB @ 3.2kHz)",
+      "Vocal Dynamics Compressor (3.5:1)",
+      "Auto Leading/Trailing Silence Trim",
+      "Broadcast Loudness Normalization (-16 LUFS)"
+    ]
+  },
+  "s13-1": {
+    "sceneKey": "s13-1",
+    "sessionId": 13,
+    "sceneIdx": 1,
+    "recordedAt": "2026-12-30T18:33:27.590Z",
+    "durationSec": 8.136,
+    "preset": "studio",
+    "appliedFilters": [
+      "High-Pass Rumble & Room-Mud Cut (85Hz / 280Hz)",
+      "FFT Noise Reduction (-25 dB floor)",
+      "Vocal Clarity & Presence EQ (+3.5dB @ 3.2kHz)",
+      "Vocal Dynamics Compressor (3.5:1)",
+      "Auto Leading/Trailing Silence Trim",
+      "Broadcast Loudness Normalization (-16 LUFS)"
+    ]
+  },
+  "s13-2": {
+    "sceneKey": "s13-2",
+    "sessionId": 13,
+    "sceneIdx": 2,
+    "recordedAt": "2026-12-30T18:33:27.590Z",
+    "durationSec": 9.467,
+    "preset": "studio",
+    "appliedFilters": [
+      "High-Pass Rumble & Room-Mud Cut (85Hz / 280Hz)",
+      "FFT Noise Reduction (-25 dB floor)",
+      "Vocal Clarity & Presence EQ (+3.5dB @ 3.2kHz)",
+      "Vocal Dynamics Compressor (3.5:1)",
+      "Auto Leading/Trailing Silence Trim",
+      "Broadcast Loudness Normalization (-16 LUFS)"
+    ]
+  },
+  "s13-3": {
+    "sceneKey": "s13-3",
+    "sessionId": 13,
+    "sceneIdx": 3,
+    "recordedAt": "2026-12-30T18:33:27.590Z",
+    "durationSec": 9.876,
+    "preset": "studio",
+    "appliedFilters": [
+      "High-Pass Rumble & Room-Mud Cut (85Hz / 280Hz)",
+      "FFT Noise Reduction (-25 dB floor)",
+      "Vocal Clarity & Presence EQ (+3.5dB @ 3.2kHz)",
+      "Vocal Dynamics Compressor (3.5:1)",
+      "Auto Leading/Trailing Silence Trim",
+      "Broadcast Loudness Normalization (-16 LUFS)"
+    ]
+  },
+  "s14-0": {
+    "sceneKey": "s14-0",
+    "sessionId": 14,
+    "sceneIdx": 0,
+    "recordedAt": "2026-12-30T18:33:27.590Z",
+    "durationSec": 8.424,
+    "preset": "studio",
+    "appliedFilters": [
+      "High-Pass Rumble & Room-Mud Cut (85Hz / 280Hz)",
+      "FFT Noise Reduction (-25 dB floor)",
+      "Vocal Clarity & Presence EQ (+3.5dB @ 3.2kHz)",
+      "Vocal Dynamics Compressor (3.5:1)",
+      "Auto Leading/Trailing Silence Trim",
+      "Broadcast Loudness Normalization (-16 LUFS)"
+    ]
+  },
+  "s14-1": {
+    "sceneKey": "s14-1",
+    "sessionId": 14,
+    "sceneIdx": 1,
+    "recordedAt": "2026-12-30T18:33:27.590Z",
+    "durationSec": 10.366,
+    "preset": "studio",
+    "appliedFilters": [
+      "High-Pass Rumble & Room-Mud Cut (85Hz / 280Hz)",
+      "FFT Noise Reduction (-25 dB floor)",
+      "Vocal Clarity & Presence EQ (+3.5dB @ 3.2kHz)",
+      "Vocal Dynamics Compressor (3.5:1)",
+      "Auto Leading/Trailing Silence Trim",
+      "Broadcast Loudness Normalization (-16 LUFS)"
+    ]
+  },
+  "s14-2": {
+    "sceneKey": "s14-2",
+    "sessionId": 14,
+    "sceneIdx": 2,
+    "recordedAt": "2026-12-30T18:33:27.590Z",
+    "durationSec": 10.867,
+    "preset": "studio",
+    "appliedFilters": [
+      "High-Pass Rumble & Room-Mud Cut (85Hz / 280Hz)",
+      "FFT Noise Reduction (-25 dB floor)",
+      "Vocal Clarity & Presence EQ (+3.5dB @ 3.2kHz)",
+      "Vocal Dynamics Compressor (3.5:1)",
+      "Auto Leading/Trailing Silence Trim",
+      "Broadcast Loudness Normalization (-16 LUFS)"
+    ]
+  },
+  "s14-3": {
+    "sceneKey": "s14-3",
+    "sessionId": 14,
+    "sceneIdx": 3,
+    "recordedAt": "2026-12-30T18:33:27.590Z",
+    "durationSec": 8.588,
+    "preset": "studio",
+    "appliedFilters": [
+      "High-Pass Rumble & Room-Mud Cut (85Hz / 280Hz)",
+      "FFT Noise Reduction (-25 dB floor)",
+      "Vocal Clarity & Presence EQ (+3.5dB @ 3.2kHz)",
+      "Vocal Dynamics Compressor (3.5:1)",
+      "Auto Leading/Trailing Silence Trim",
+      "Broadcast Loudness Normalization (-16 LUFS)"
+    ]
+  },
+  "s15-0": {
+    "sceneKey": "s15-0",
+    "sessionId": 15,
+    "sceneIdx": 0,
+    "recordedAt": "2026-12-30T18:33:27.590Z",
+    "durationSec": 9.164,
+    "preset": "studio",
+    "appliedFilters": [
+      "High-Pass Rumble & Room-Mud Cut (85Hz / 280Hz)",
+      "FFT Noise Reduction (-25 dB floor)",
+      "Vocal Clarity & Presence EQ (+3.5dB @ 3.2kHz)",
+      "Vocal Dynamics Compressor (3.5:1)",
+      "Auto Leading/Trailing Silence Trim",
+      "Broadcast Loudness Normalization (-16 LUFS)"
+    ]
+  },
+  "s15-1": {
+    "sceneKey": "s15-1",
+    "sessionId": 15,
+    "sceneIdx": 1,
+    "recordedAt": "2026-12-30T18:33:27.590Z",
+    "durationSec": 11.277,
+    "preset": "studio",
+    "appliedFilters": [
+      "High-Pass Rumble & Room-Mud Cut (85Hz / 280Hz)",
+      "FFT Noise Reduction (-25 dB floor)",
+      "Vocal Clarity & Presence EQ (+3.5dB @ 3.2kHz)",
+      "Vocal Dynamics Compressor (3.5:1)",
+      "Auto Leading/Trailing Silence Trim",
+      "Broadcast Loudness Normalization (-16 LUFS)"
+    ]
+  },
+  "s15-2": {
+    "sceneKey": "s15-2",
+    "sessionId": 15,
+    "sceneIdx": 2,
+    "recordedAt": "2026-12-30T18:33:27.590Z",
+    "durationSec": 9.911,
+    "preset": "studio",
+    "appliedFilters": [
+      "High-Pass Rumble & Room-Mud Cut (85Hz / 280Hz)",
+      "FFT Noise Reduction (-25 dB floor)",
+      "Vocal Clarity & Presence EQ (+3.5dB @ 3.2kHz)",
+      "Vocal Dynamics Compressor (3.5:1)",
+      "Auto Leading/Trailing Silence Trim",
+      "Broadcast Loudness Normalization (-16 LUFS)"
+    ]
+  },
+  "s15-3": {
+    "sceneKey": "s15-3",
+    "sessionId": 15,
+    "sceneIdx": 3,
+    "recordedAt": "2026-12-30T18:33:27.590Z",
+    "durationSec": 9.396,
+    "preset": "studio",
+    "appliedFilters": [
+      "High-Pass Rumble & Room-Mud Cut (85Hz / 280Hz)",
+      "FFT Noise Reduction (-25 dB floor)",
+      "Vocal Clarity & Presence EQ (+3.5dB @ 3.2kHz)",
+      "Vocal Dynamics Compressor (3.5:1)",
+      "Auto Leading/Trailing Silence Trim",
+      "Broadcast Loudness Normalization (-16 LUFS)"
+    ]
+  },
+  "s16-0": {
+    "sceneKey": "s16-0",
+    "sessionId": 16,
+    "sceneIdx": 0,
+    "recordedAt": "2026-12-30T18:33:27.590Z",
+    "durationSec": 9.12,
+    "preset": "studio",
+    "appliedFilters": [
+      "High-Pass Rumble & Room-Mud Cut (85Hz / 280Hz)",
+      "FFT Noise Reduction (-25 dB floor)",
+      "Vocal Clarity & Presence EQ (+3.5dB @ 3.2kHz)",
+      "Vocal Dynamics Compressor (3.5:1)",
+      "Auto Leading/Trailing Silence Trim",
+      "Broadcast Loudness Normalization (-16 LUFS)"
+    ]
+  },
+  "s16-1": {
+    "sceneKey": "s16-1",
+    "sessionId": 16,
+    "sceneIdx": 1,
+    "recordedAt": "2026-12-30T18:33:27.590Z",
+    "durationSec": 9.31,
+    "preset": "studio",
+    "appliedFilters": [
+      "High-Pass Rumble & Room-Mud Cut (85Hz / 280Hz)",
+      "FFT Noise Reduction (-25 dB floor)",
+      "Vocal Clarity & Presence EQ (+3.5dB @ 3.2kHz)",
+      "Vocal Dynamics Compressor (3.5:1)",
+      "Auto Leading/Trailing Silence Trim",
+      "Broadcast Loudness Normalization (-16 LUFS)"
+    ]
+  },
+  "s16-2": {
+    "sceneKey": "s16-2",
+    "sessionId": 16,
+    "sceneIdx": 2,
+    "recordedAt": "2026-12-30T18:33:27.590Z",
+    "durationSec": 11.285,
+    "preset": "studio",
+    "appliedFilters": [
+      "High-Pass Rumble & Room-Mud Cut (85Hz / 280Hz)",
+      "FFT Noise Reduction (-25 dB floor)",
+      "Vocal Clarity & Presence EQ (+3.5dB @ 3.2kHz)",
+      "Vocal Dynamics Compressor (3.5:1)",
+      "Auto Leading/Trailing Silence Trim",
+      "Broadcast Loudness Normalization (-16 LUFS)"
+    ]
+  },
+  "s16-3": {
+    "sceneKey": "s16-3",
+    "sessionId": 16,
+    "sceneIdx": 3,
+    "recordedAt": "2026-12-30T18:33:27.590Z",
+    "durationSec": 7.001,
+    "preset": "studio",
+    "appliedFilters": [
+      "High-Pass Rumble & Room-Mud Cut (85Hz / 280Hz)",
+      "FFT Noise Reduction (-25 dB floor)",
+      "Vocal Clarity & Presence EQ (+3.5dB @ 3.2kHz)",
+      "Vocal Dynamics Compressor (3.5:1)",
+      "Auto Leading/Trailing Silence Trim",
+      "Broadcast Loudness Normalization (-16 LUFS)"
+    ]
+  },
+  "s17-0": {
+    "sceneKey": "s17-0",
+    "sessionId": 17,
+    "sceneIdx": 0,
+    "recordedAt": "2026-12-30T18:33:27.590Z",
+    "durationSec": 10.277,
+    "preset": "studio",
+    "appliedFilters": [
+      "High-Pass Rumble & Room-Mud Cut (85Hz / 280Hz)",
+      "FFT Noise Reduction (-25 dB floor)",
+      "Vocal Clarity & Presence EQ (+3.5dB @ 3.2kHz)",
+      "Vocal Dynamics Compressor (3.5:1)",
+      "Auto Leading/Trailing Silence Trim",
+      "Broadcast Loudness Normalization (-16 LUFS)"
+    ]
+  },
+  "s17-1": {
+    "sceneKey": "s17-1",
+    "sessionId": 17,
+    "sceneIdx": 1,
+    "recordedAt": "2026-12-30T18:33:27.590Z",
+    "durationSec": 9.794,
+    "preset": "studio",
+    "appliedFilters": [
+      "High-Pass Rumble & Room-Mud Cut (85Hz / 280Hz)",
+      "FFT Noise Reduction (-25 dB floor)",
+      "Vocal Clarity & Presence EQ (+3.5dB @ 3.2kHz)",
+      "Vocal Dynamics Compressor (3.5:1)",
+      "Auto Leading/Trailing Silence Trim",
+      "Broadcast Loudness Normalization (-16 LUFS)"
+    ]
+  },
+  "s17-2": {
+    "sceneKey": "s17-2",
+    "sessionId": 17,
+    "sceneIdx": 2,
+    "recordedAt": "2026-12-30T18:33:27.590Z",
+    "durationSec": 11.123,
+    "preset": "studio",
+    "appliedFilters": [
+      "High-Pass Rumble & Room-Mud Cut (85Hz / 280Hz)",
+      "FFT Noise Reduction (-25 dB floor)",
+      "Vocal Clarity & Presence EQ (+3.5dB @ 3.2kHz)",
+      "Vocal Dynamics Compressor (3.5:1)",
+      "Auto Leading/Trailing Silence Trim",
+      "Broadcast Loudness Normalization (-16 LUFS)"
+    ]
+  },
+  "s17-3": {
+    "sceneKey": "s17-3",
+    "sessionId": 17,
+    "sceneIdx": 3,
+    "recordedAt": "2026-12-30T18:33:27.590Z",
+    "durationSec": 8.456,
+    "preset": "studio",
+    "appliedFilters": [
+      "High-Pass Rumble & Room-Mud Cut (85Hz / 280Hz)",
+      "FFT Noise Reduction (-25 dB floor)",
+      "Vocal Clarity & Presence EQ (+3.5dB @ 3.2kHz)",
+      "Vocal Dynamics Compressor (3.5:1)",
+      "Auto Leading/Trailing Silence Trim",
+      "Broadcast Loudness Normalization (-16 LUFS)"
+    ]
+  },
+  "s18-0": {
+    "sceneKey": "s18-0",
+    "sessionId": 18,
+    "sceneIdx": 0,
+    "recordedAt": "2026-12-30T18:33:27.590Z",
+    "durationSec": 9.341,
+    "preset": "studio",
+    "appliedFilters": [
+      "High-Pass Rumble & Room-Mud Cut (85Hz / 280Hz)",
+      "FFT Noise Reduction (-25 dB floor)",
+      "Vocal Clarity & Presence EQ (+3.5dB @ 3.2kHz)",
+      "Vocal Dynamics Compressor (3.5:1)",
+      "Auto Leading/Trailing Silence Trim",
+      "Broadcast Loudness Normalization (-16 LUFS)"
+    ]
+  },
+  "s18-1": {
+    "sceneKey": "s18-1",
+    "sessionId": 18,
+    "sceneIdx": 1,
+    "recordedAt": "2026-12-30T18:33:27.590Z",
+    "durationSec": 8.102,
+    "preset": "studio",
+    "appliedFilters": [
+      "High-Pass Rumble & Room-Mud Cut (85Hz / 280Hz)",
+      "FFT Noise Reduction (-25 dB floor)",
+      "Vocal Clarity & Presence EQ (+3.5dB @ 3.2kHz)",
+      "Vocal Dynamics Compressor (3.5:1)",
+      "Auto Leading/Trailing Silence Trim",
+      "Broadcast Loudness Normalization (-16 LUFS)"
+    ]
+  },
+  "s18-2": {
+    "sceneKey": "s18-2",
+    "sessionId": 18,
+    "sceneIdx": 2,
+    "recordedAt": "2026-12-30T18:33:27.590Z",
+    "durationSec": 11.872,
+    "preset": "studio",
+    "appliedFilters": [
+      "High-Pass Rumble & Room-Mud Cut (85Hz / 280Hz)",
+      "FFT Noise Reduction (-25 dB floor)",
+      "Vocal Clarity & Presence EQ (+3.5dB @ 3.2kHz)",
+      "Vocal Dynamics Compressor (3.5:1)",
+      "Auto Leading/Trailing Silence Trim",
+      "Broadcast Loudness Normalization (-16 LUFS)"
+    ]
+  },
+  "s18-3": {
+    "sceneKey": "s18-3",
+    "sessionId": 18,
+    "sceneIdx": 3,
+    "recordedAt": "2026-12-30T18:33:27.590Z",
+    "durationSec": 9.755,
+    "preset": "studio",
+    "appliedFilters": [
+      "High-Pass Rumble & Room-Mud Cut (85Hz / 280Hz)",
+      "FFT Noise Reduction (-25 dB floor)",
+      "Vocal Clarity & Presence EQ (+3.5dB @ 3.2kHz)",
+      "Vocal Dynamics Compressor (3.5:1)",
+      "Auto Leading/Trailing Silence Trim",
+      "Broadcast Loudness Normalization (-16 LUFS)"
+    ]
+  },
+  "s19-0": {
+    "sceneKey": "s19-0",
+    "sessionId": 19,
+    "sceneIdx": 0,
+    "recordedAt": "2026-12-30T18:33:27.590Z",
+    "durationSec": 10.497,
+    "preset": "studio",
+    "appliedFilters": [
+      "High-Pass Rumble & Room-Mud Cut (85Hz / 280Hz)",
+      "FFT Noise Reduction (-25 dB floor)",
+      "Vocal Clarity & Presence EQ (+3.5dB @ 3.2kHz)",
+      "Vocal Dynamics Compressor (3.5:1)",
+      "Auto Leading/Trailing Silence Trim",
+      "Broadcast Loudness Normalization (-16 LUFS)"
+    ]
+  },
+  "s19-1": {
+    "sceneKey": "s19-1",
+    "sessionId": 19,
+    "sceneIdx": 1,
+    "recordedAt": "2026-12-30T18:33:27.590Z",
+    "durationSec": 9.644,
+    "preset": "studio",
+    "appliedFilters": [
+      "High-Pass Rumble & Room-Mud Cut (85Hz / 280Hz)",
+      "FFT Noise Reduction (-25 dB floor)",
+      "Vocal Clarity & Presence EQ (+3.5dB @ 3.2kHz)",
+      "Vocal Dynamics Compressor (3.5:1)",
+      "Auto Leading/Trailing Silence Trim",
+      "Broadcast Loudness Normalization (-16 LUFS)"
+    ]
+  },
+  "s19-2": {
+    "sceneKey": "s19-2",
+    "sessionId": 19,
+    "sceneIdx": 2,
+    "recordedAt": "2026-12-30T18:33:27.590Z",
+    "durationSec": 10.122,
+    "preset": "studio",
+    "appliedFilters": [
+      "High-Pass Rumble & Room-Mud Cut (85Hz / 280Hz)",
+      "FFT Noise Reduction (-25 dB floor)",
+      "Vocal Clarity & Presence EQ (+3.5dB @ 3.2kHz)",
+      "Vocal Dynamics Compressor (3.5:1)",
+      "Auto Leading/Trailing Silence Trim",
+      "Broadcast Loudness Normalization (-16 LUFS)"
+    ]
+  },
+  "s19-3": {
+    "sceneKey": "s19-3",
+    "sessionId": 19,
+    "sceneIdx": 3,
+    "recordedAt": "2026-12-30T18:33:27.590Z",
+    "durationSec": 10.711,
+    "preset": "studio",
+    "appliedFilters": [
+      "High-Pass Rumble & Room-Mud Cut (85Hz / 280Hz)",
+      "FFT Noise Reduction (-25 dB floor)",
+      "Vocal Clarity & Presence EQ (+3.5dB @ 3.2kHz)",
+      "Vocal Dynamics Compressor (3.5:1)",
+      "Auto Leading/Trailing Silence Trim",
+      "Broadcast Loudness Normalization (-16 LUFS)"
+    ]
+  },
+  "s20-0": {
+    "sceneKey": "s20-0",
+    "sessionId": 20,
+    "sceneIdx": 0,
+    "recordedAt": "2026-12-30T18:33:27.590Z",
+    "durationSec": 8.318,
+    "preset": "studio",
+    "appliedFilters": [
+      "High-Pass Rumble & Room-Mud Cut (85Hz / 280Hz)",
+      "FFT Noise Reduction (-25 dB floor)",
+      "Vocal Clarity & Presence EQ (+3.5dB @ 3.2kHz)",
+      "Vocal Dynamics Compressor (3.5:1)",
+      "Auto Leading/Trailing Silence Trim",
+      "Broadcast Loudness Normalization (-16 LUFS)"
+    ]
+  },
+  "s20-1": {
+    "sceneKey": "s20-1",
+    "sessionId": 20,
+    "sceneIdx": 1,
+    "recordedAt": "2026-12-30T18:33:27.590Z",
+    "durationSec": 7.998,
+    "preset": "studio",
+    "appliedFilters": [
+      "High-Pass Rumble & Room-Mud Cut (85Hz / 280Hz)",
+      "FFT Noise Reduction (-25 dB floor)",
+      "Vocal Clarity & Presence EQ (+3.5dB @ 3.2kHz)",
+      "Vocal Dynamics Compressor (3.5:1)",
+      "Auto Leading/Trailing Silence Trim",
+      "Broadcast Loudness Normalization (-16 LUFS)"
+    ]
+  },
+  "s20-2": {
+    "sceneKey": "s20-2",
+    "sessionId": 20,
+    "sceneIdx": 2,
+    "recordedAt": "2026-12-30T18:33:27.590Z",
+    "durationSec": 9.332,
+    "preset": "studio",
+    "appliedFilters": [
+      "High-Pass Rumble & Room-Mud Cut (85Hz / 280Hz)",
+      "FFT Noise Reduction (-25 dB floor)",
+      "Vocal Clarity & Presence EQ (+3.5dB @ 3.2kHz)",
+      "Vocal Dynamics Compressor (3.5:1)",
+      "Auto Leading/Trailing Silence Trim",
+      "Broadcast Loudness Normalization (-16 LUFS)"
+    ]
+  },
+  "s20-3": {
+    "sceneKey": "s20-3",
+    "sessionId": 20,
+    "sceneIdx": 3,
+    "recordedAt": "2026-12-30T18:33:27.590Z",
+    "durationSec": 7.661,
+    "preset": "studio",
+    "appliedFilters": [
+      "High-Pass Rumble & Room-Mud Cut (85Hz / 280Hz)",
+      "FFT Noise Reduction (-25 dB floor)",
+      "Vocal Clarity & Presence EQ (+3.5dB @ 3.2kHz)",
+      "Vocal Dynamics Compressor (3.5:1)",
+      "Auto Leading/Trailing Silence Trim",
+      "Broadcast Loudness Normalization (-16 LUFS)"
+    ]
+  },
+  "s21-0": {
+    "sceneKey": "s21-0",
+    "sessionId": 21,
+    "sceneIdx": 0,
+    "recordedAt": "2026-12-30T18:33:27.590Z",
+    "durationSec": 9.211,
+    "preset": "studio",
+    "appliedFilters": [
+      "High-Pass Rumble & Room-Mud Cut (85Hz / 280Hz)",
+      "FFT Noise Reduction (-25 dB floor)",
+      "Vocal Clarity & Presence EQ (+3.5dB @ 3.2kHz)",
+      "Vocal Dynamics Compressor (3.5:1)",
+      "Auto Leading/Trailing Silence Trim",
+      "Broadcast Loudness Normalization (-16 LUFS)"
+    ]
+  },
+  "s21-1": {
+    "sceneKey": "s21-1",
+    "sessionId": 21,
+    "sceneIdx": 1,
+    "recordedAt": "2026-12-30T18:33:27.590Z",
+    "durationSec": 9.351,
+    "preset": "studio",
+    "appliedFilters": [
+      "High-Pass Rumble & Room-Mud Cut (85Hz / 280Hz)",
+      "FFT Noise Reduction (-25 dB floor)",
+      "Vocal Clarity & Presence EQ (+3.5dB @ 3.2kHz)",
+      "Vocal Dynamics Compressor (3.5:1)",
+      "Auto Leading/Trailing Silence Trim",
+      "Broadcast Loudness Normalization (-16 LUFS)"
+    ]
+  },
+  "s21-2": {
+    "sceneKey": "s21-2",
+    "sessionId": 21,
+    "sceneIdx": 2,
+    "recordedAt": "2026-12-30T18:33:27.590Z",
+    "durationSec": 9.756,
+    "preset": "studio",
+    "appliedFilters": [
+      "High-Pass Rumble & Room-Mud Cut (85Hz / 280Hz)",
+      "FFT Noise Reduction (-25 dB floor)",
+      "Vocal Clarity & Presence EQ (+3.5dB @ 3.2kHz)",
+      "Vocal Dynamics Compressor (3.5:1)",
+      "Auto Leading/Trailing Silence Trim",
+      "Broadcast Loudness Normalization (-16 LUFS)"
+    ]
+  },
+  "s21-3": {
+    "sceneKey": "s21-3",
+    "sessionId": 21,
+    "sceneIdx": 3,
+    "recordedAt": "2026-12-30T18:33:27.590Z",
+    "durationSec": 8.141,
+    "preset": "studio",
+    "appliedFilters": [
+      "High-Pass Rumble & Room-Mud Cut (85Hz / 280Hz)",
+      "FFT Noise Reduction (-25 dB floor)",
+      "Vocal Clarity & Presence EQ (+3.5dB @ 3.2kHz)",
+      "Vocal Dynamics Compressor (3.5:1)",
+      "Auto Leading/Trailing Silence Trim",
+      "Broadcast Loudness Normalization (-16 LUFS)"
+    ]
+  },
+  "s22-0": {
+    "sceneKey": "s22-0",
+    "sessionId": 22,
+    "sceneIdx": 0,
+    "recordedAt": "2026-12-30T18:33:27.590Z",
+    "durationSec": 10.216,
+    "preset": "studio",
+    "appliedFilters": [
+      "High-Pass Rumble & Room-Mud Cut (85Hz / 280Hz)",
+      "FFT Noise Reduction (-25 dB floor)",
+      "Vocal Clarity & Presence EQ (+3.5dB @ 3.2kHz)",
+      "Vocal Dynamics Compressor (3.5:1)",
+      "Auto Leading/Trailing Silence Trim",
+      "Broadcast Loudness Normalization (-16 LUFS)"
+    ]
+  },
+  "s22-1": {
+    "sceneKey": "s22-1",
+    "sessionId": 22,
+    "sceneIdx": 1,
+    "recordedAt": "2026-12-30T18:33:27.590Z",
+    "durationSec": 11.584,
+    "preset": "studio",
+    "appliedFilters": [
+      "High-Pass Rumble & Room-Mud Cut (85Hz / 280Hz)",
+      "FFT Noise Reduction (-25 dB floor)",
+      "Vocal Clarity & Presence EQ (+3.5dB @ 3.2kHz)",
+      "Vocal Dynamics Compressor (3.5:1)",
+      "Auto Leading/Trailing Silence Trim",
+      "Broadcast Loudness Normalization (-16 LUFS)"
+    ]
+  },
+  "s22-2": {
+    "sceneKey": "s22-2",
+    "sessionId": 22,
+    "sceneIdx": 2,
+    "recordedAt": "2026-12-30T18:33:27.590Z",
+    "durationSec": 9.971,
+    "preset": "studio",
+    "appliedFilters": [
+      "High-Pass Rumble & Room-Mud Cut (85Hz / 280Hz)",
+      "FFT Noise Reduction (-25 dB floor)",
+      "Vocal Clarity & Presence EQ (+3.5dB @ 3.2kHz)",
+      "Vocal Dynamics Compressor (3.5:1)",
+      "Auto Leading/Trailing Silence Trim",
+      "Broadcast Loudness Normalization (-16 LUFS)"
+    ]
+  },
+  "s22-3": {
+    "sceneKey": "s22-3",
+    "sessionId": 22,
+    "sceneIdx": 3,
+    "recordedAt": "2026-12-30T18:33:27.590Z",
+    "durationSec": 7.437,
+    "preset": "studio",
+    "appliedFilters": [
+      "High-Pass Rumble & Room-Mud Cut (85Hz / 280Hz)",
+      "FFT Noise Reduction (-25 dB floor)",
+      "Vocal Clarity & Presence EQ (+3.5dB @ 3.2kHz)",
+      "Vocal Dynamics Compressor (3.5:1)",
+      "Auto Leading/Trailing Silence Trim",
+      "Broadcast Loudness Normalization (-16 LUFS)"
+    ]
+  },
+  "s23-0": {
+    "sceneKey": "s23-0",
+    "sessionId": 23,
+    "sceneIdx": 0,
+    "recordedAt": "2026-12-30T18:33:27.590Z",
+    "durationSec": 9.067,
+    "preset": "studio",
+    "appliedFilters": [
+      "High-Pass Rumble & Room-Mud Cut (85Hz / 280Hz)",
+      "FFT Noise Reduction (-25 dB floor)",
+      "Vocal Clarity & Presence EQ (+3.5dB @ 3.2kHz)",
+      "Vocal Dynamics Compressor (3.5:1)",
+      "Auto Leading/Trailing Silence Trim",
+      "Broadcast Loudness Normalization (-16 LUFS)"
+    ]
+  },
+  "s23-1": {
+    "sceneKey": "s23-1",
+    "sessionId": 23,
+    "sceneIdx": 1,
+    "recordedAt": "2026-12-30T18:33:27.590Z",
+    "durationSec": 8.648,
+    "preset": "studio",
+    "appliedFilters": [
+      "High-Pass Rumble & Room-Mud Cut (85Hz / 280Hz)",
+      "FFT Noise Reduction (-25 dB floor)",
+      "Vocal Clarity & Presence EQ (+3.5dB @ 3.2kHz)",
+      "Vocal Dynamics Compressor (3.5:1)",
+      "Auto Leading/Trailing Silence Trim",
+      "Broadcast Loudness Normalization (-16 LUFS)"
+    ]
+  },
+  "s23-2": {
+    "sceneKey": "s23-2",
+    "sessionId": 23,
+    "sceneIdx": 2,
+    "recordedAt": "2026-12-30T18:33:27.590Z",
+    "durationSec": 8.97,
+    "preset": "studio",
+    "appliedFilters": [
+      "High-Pass Rumble & Room-Mud Cut (85Hz / 280Hz)",
+      "FFT Noise Reduction (-25 dB floor)",
+      "Vocal Clarity & Presence EQ (+3.5dB @ 3.2kHz)",
+      "Vocal Dynamics Compressor (3.5:1)",
+      "Auto Leading/Trailing Silence Trim",
+      "Broadcast Loudness Normalization (-16 LUFS)"
+    ]
+  },
+  "s23-3": {
+    "sceneKey": "s23-3",
+    "sessionId": 23,
+    "sceneIdx": 3,
+    "recordedAt": "2026-12-30T18:33:27.590Z",
+    "durationSec": 7.832,
+    "preset": "studio",
+    "appliedFilters": [
+      "High-Pass Rumble & Room-Mud Cut (85Hz / 280Hz)",
+      "FFT Noise Reduction (-25 dB floor)",
+      "Vocal Clarity & Presence EQ (+3.5dB @ 3.2kHz)",
+      "Vocal Dynamics Compressor (3.5:1)",
+      "Auto Leading/Trailing Silence Trim",
+      "Broadcast Loudness Normalization (-16 LUFS)"
+    ]
+  },
+  "s24-0": {
+    "sceneKey": "s24-0",
+    "sessionId": 24,
+    "sceneIdx": 0,
+    "recordedAt": "2026-12-30T18:33:27.590Z",
+    "durationSec": 9.586,
+    "preset": "studio",
+    "appliedFilters": [
+      "High-Pass Rumble & Room-Mud Cut (85Hz / 280Hz)",
+      "FFT Noise Reduction (-25 dB floor)",
+      "Vocal Clarity & Presence EQ (+3.5dB @ 3.2kHz)",
+      "Vocal Dynamics Compressor (3.5:1)",
+      "Auto Leading/Trailing Silence Trim",
+      "Broadcast Loudness Normalization (-16 LUFS)"
+    ]
+  },
+  "s24-1": {
+    "sceneKey": "s24-1",
+    "sessionId": 24,
+    "sceneIdx": 1,
+    "recordedAt": "2026-12-30T18:33:27.590Z",
+    "durationSec": 7.284,
+    "preset": "studio",
+    "appliedFilters": [
+      "High-Pass Rumble & Room-Mud Cut (85Hz / 280Hz)",
+      "FFT Noise Reduction (-25 dB floor)",
+      "Vocal Clarity & Presence EQ (+3.5dB @ 3.2kHz)",
+      "Vocal Dynamics Compressor (3.5:1)",
+      "Auto Leading/Trailing Silence Trim",
+      "Broadcast Loudness Normalization (-16 LUFS)"
+    ]
+  },
+  "s24-2": {
+    "sceneKey": "s24-2",
+    "sessionId": 24,
+    "sceneIdx": 2,
+    "recordedAt": "2026-12-30T18:33:27.590Z",
+    "durationSec": 12.869,
+    "preset": "studio",
+    "appliedFilters": [
+      "High-Pass Rumble & Room-Mud Cut (85Hz / 280Hz)",
+      "FFT Noise Reduction (-25 dB floor)",
+      "Vocal Clarity & Presence EQ (+3.5dB @ 3.2kHz)",
+      "Vocal Dynamics Compressor (3.5:1)",
+      "Auto Leading/Trailing Silence Trim",
+      "Broadcast Loudness Normalization (-16 LUFS)"
+    ]
+  },
+  "s24-3": {
+    "sceneKey": "s24-3",
+    "sessionId": 24,
+    "sceneIdx": 3,
+    "recordedAt": "2026-12-30T18:33:27.590Z",
+    "durationSec": 8.003,
+    "preset": "studio",
+    "appliedFilters": [
+      "High-Pass Rumble & Room-Mud Cut (85Hz / 280Hz)",
+      "FFT Noise Reduction (-25 dB floor)",
+      "Vocal Clarity & Presence EQ (+3.5dB @ 3.2kHz)",
+      "Vocal Dynamics Compressor (3.5:1)",
+      "Auto Leading/Trailing Silence Trim",
+      "Broadcast Loudness Normalization (-16 LUFS)"
+    ]
+  },
+  "s25-0": {
+    "sceneKey": "s25-0",
+    "sessionId": 25,
+    "sceneIdx": 0,
+    "recordedAt": "2026-12-30T18:33:27.590Z",
+    "durationSec": 9.244,
+    "preset": "studio",
+    "appliedFilters": [
+      "High-Pass Rumble & Room-Mud Cut (85Hz / 280Hz)",
+      "FFT Noise Reduction (-25 dB floor)",
+      "Vocal Clarity & Presence EQ (+3.5dB @ 3.2kHz)",
+      "Vocal Dynamics Compressor (3.5:1)",
+      "Auto Leading/Trailing Silence Trim",
+      "Broadcast Loudness Normalization (-16 LUFS)"
+    ]
+  },
+  "s25-1": {
+    "sceneKey": "s25-1",
+    "sessionId": 25,
+    "sceneIdx": 1,
+    "recordedAt": "2026-12-30T18:33:27.590Z",
+    "durationSec": 8.864,
+    "preset": "studio",
+    "appliedFilters": [
+      "High-Pass Rumble & Room-Mud Cut (85Hz / 280Hz)",
+      "FFT Noise Reduction (-25 dB floor)",
+      "Vocal Clarity & Presence EQ (+3.5dB @ 3.2kHz)",
+      "Vocal Dynamics Compressor (3.5:1)",
+      "Auto Leading/Trailing Silence Trim",
+      "Broadcast Loudness Normalization (-16 LUFS)"
+    ]
+  },
+  "s25-2": {
+    "sceneKey": "s25-2",
+    "sessionId": 25,
+    "sceneIdx": 2,
+    "recordedAt": "2026-12-30T18:33:27.590Z",
+    "durationSec": 8.895,
+    "preset": "studio",
+    "appliedFilters": [
+      "High-Pass Rumble & Room-Mud Cut (85Hz / 280Hz)",
+      "FFT Noise Reduction (-25 dB floor)",
+      "Vocal Clarity & Presence EQ (+3.5dB @ 3.2kHz)",
+      "Vocal Dynamics Compressor (3.5:1)",
+      "Auto Leading/Trailing Silence Trim",
+      "Broadcast Loudness Normalization (-16 LUFS)"
+    ]
+  },
+  "s25-3": {
+    "sceneKey": "s25-3",
+    "sessionId": 25,
+    "sceneIdx": 3,
+    "recordedAt": "2026-12-30T18:33:27.590Z",
+    "durationSec": 10.094,
+    "preset": "studio",
+    "appliedFilters": [
+      "High-Pass Rumble & Room-Mud Cut (85Hz / 280Hz)",
+      "FFT Noise Reduction (-25 dB floor)",
+      "Vocal Clarity & Presence EQ (+3.5dB @ 3.2kHz)",
+      "Vocal Dynamics Compressor (3.5:1)",
+      "Auto Leading/Trailing Silence Trim",
+      "Broadcast Loudness Normalization (-16 LUFS)"
+    ]
+  },
+  "s26-0": {
+    "sceneKey": "s26-0",
+    "sessionId": 26,
+    "sceneIdx": 0,
+    "recordedAt": "2026-12-30T18:33:27.590Z",
+    "durationSec": 9.625,
+    "preset": "studio",
+    "appliedFilters": [
+      "High-Pass Rumble & Room-Mud Cut (85Hz / 280Hz)",
+      "FFT Noise Reduction (-25 dB floor)",
+      "Vocal Clarity & Presence EQ (+3.5dB @ 3.2kHz)",
+      "Vocal Dynamics Compressor (3.5:1)",
+      "Auto Leading/Trailing Silence Trim",
+      "Broadcast Loudness Normalization (-16 LUFS)"
+    ]
+  },
+  "s26-1": {
+    "sceneKey": "s26-1",
+    "sessionId": 26,
+    "sceneIdx": 1,
+    "recordedAt": "2026-12-30T18:33:27.590Z",
+    "durationSec": 10.107,
+    "preset": "studio",
+    "appliedFilters": [
+      "High-Pass Rumble & Room-Mud Cut (85Hz / 280Hz)",
+      "FFT Noise Reduction (-25 dB floor)",
+      "Vocal Clarity & Presence EQ (+3.5dB @ 3.2kHz)",
+      "Vocal Dynamics Compressor (3.5:1)",
+      "Auto Leading/Trailing Silence Trim",
+      "Broadcast Loudness Normalization (-16 LUFS)"
+    ]
+  },
+  "s26-2": {
+    "sceneKey": "s26-2",
+    "sessionId": 26,
+    "sceneIdx": 2,
+    "recordedAt": "2026-12-30T18:33:27.590Z",
+    "durationSec": 9.258,
+    "preset": "studio",
+    "appliedFilters": [
+      "High-Pass Rumble & Room-Mud Cut (85Hz / 280Hz)",
+      "FFT Noise Reduction (-25 dB floor)",
+      "Vocal Clarity & Presence EQ (+3.5dB @ 3.2kHz)",
+      "Vocal Dynamics Compressor (3.5:1)",
+      "Auto Leading/Trailing Silence Trim",
+      "Broadcast Loudness Normalization (-16 LUFS)"
+    ]
+  },
+  "s26-3": {
+    "sceneKey": "s26-3",
+    "sessionId": 26,
+    "sceneIdx": 3,
+    "recordedAt": "2026-12-30T18:33:27.590Z",
+    "durationSec": 8.301,
+    "preset": "studio",
+    "appliedFilters": [
+      "High-Pass Rumble & Room-Mud Cut (85Hz / 280Hz)",
+      "FFT Noise Reduction (-25 dB floor)",
+      "Vocal Clarity & Presence EQ (+3.5dB @ 3.2kHz)",
+      "Vocal Dynamics Compressor (3.5:1)",
+      "Auto Leading/Trailing Silence Trim",
+      "Broadcast Loudness Normalization (-16 LUFS)"
+    ]
+  },
+  "s27-0": {
+    "sceneKey": "s27-0",
+    "sessionId": 27,
+    "sceneIdx": 0,
+    "recordedAt": "2026-12-30T18:33:27.590Z",
+    "durationSec": 8.299,
+    "preset": "studio",
+    "appliedFilters": [
+      "High-Pass Rumble & Room-Mud Cut (85Hz / 280Hz)",
+      "FFT Noise Reduction (-25 dB floor)",
+      "Vocal Clarity & Presence EQ (+3.5dB @ 3.2kHz)",
+      "Vocal Dynamics Compressor (3.5:1)",
+      "Auto Leading/Trailing Silence Trim",
+      "Broadcast Loudness Normalization (-16 LUFS)"
+    ]
+  },
+  "s27-1": {
+    "sceneKey": "s27-1",
+    "sessionId": 27,
+    "sceneIdx": 1,
+    "recordedAt": "2026-12-30T18:33:27.590Z",
+    "durationSec": 9.875,
+    "preset": "studio",
+    "appliedFilters": [
+      "High-Pass Rumble & Room-Mud Cut (85Hz / 280Hz)",
+      "FFT Noise Reduction (-25 dB floor)",
+      "Vocal Clarity & Presence EQ (+3.5dB @ 3.2kHz)",
+      "Vocal Dynamics Compressor (3.5:1)",
+      "Auto Leading/Trailing Silence Trim",
+      "Broadcast Loudness Normalization (-16 LUFS)"
+    ]
+  },
+  "s27-2": {
+    "sceneKey": "s27-2",
+    "sessionId": 27,
+    "sceneIdx": 2,
+    "recordedAt": "2026-12-30T18:33:27.590Z",
+    "durationSec": 11.716,
+    "preset": "studio",
+    "appliedFilters": [
+      "High-Pass Rumble & Room-Mud Cut (85Hz / 280Hz)",
+      "FFT Noise Reduction (-25 dB floor)",
+      "Vocal Clarity & Presence EQ (+3.5dB @ 3.2kHz)",
+      "Vocal Dynamics Compressor (3.5:1)",
+      "Auto Leading/Trailing Silence Trim",
+      "Broadcast Loudness Normalization (-16 LUFS)"
+    ]
+  },
+  "s27-3": {
+    "sceneKey": "s27-3",
+    "sessionId": 27,
+    "sceneIdx": 3,
+    "recordedAt": "2026-12-30T18:33:27.590Z",
+    "durationSec": 7.489,
+    "preset": "studio",
+    "appliedFilters": [
+      "High-Pass Rumble & Room-Mud Cut (85Hz / 280Hz)",
+      "FFT Noise Reduction (-25 dB floor)",
+      "Vocal Clarity & Presence EQ (+3.5dB @ 3.2kHz)",
+      "Vocal Dynamics Compressor (3.5:1)",
+      "Auto Leading/Trailing Silence Trim",
+      "Broadcast Loudness Normalization (-16 LUFS)"
+    ]
+  },
+  "s28-0": {
+    "sceneKey": "s28-0",
+    "sessionId": 28,
+    "sceneIdx": 0,
+    "recordedAt": "2026-12-30T18:33:27.590Z",
+    "durationSec": 9.508,
+    "preset": "studio",
+    "appliedFilters": [
+      "High-Pass Rumble & Room-Mud Cut (85Hz / 280Hz)",
+      "FFT Noise Reduction (-25 dB floor)",
+      "Vocal Clarity & Presence EQ (+3.5dB @ 3.2kHz)",
+      "Vocal Dynamics Compressor (3.5:1)",
+      "Auto Leading/Trailing Silence Trim",
+      "Broadcast Loudness Normalization (-16 LUFS)"
+    ]
+  },
+  "s28-1": {
+    "sceneKey": "s28-1",
+    "sessionId": 28,
+    "sceneIdx": 1,
+    "recordedAt": "2026-12-30T18:33:27.590Z",
+    "durationSec": 11.58,
+    "preset": "studio",
+    "appliedFilters": [
+      "High-Pass Rumble & Room-Mud Cut (85Hz / 280Hz)",
+      "FFT Noise Reduction (-25 dB floor)",
+      "Vocal Clarity & Presence EQ (+3.5dB @ 3.2kHz)",
+      "Vocal Dynamics Compressor (3.5:1)",
+      "Auto Leading/Trailing Silence Trim",
+      "Broadcast Loudness Normalization (-16 LUFS)"
+    ]
+  },
+  "s28-2": {
+    "sceneKey": "s28-2",
+    "sessionId": 28,
+    "sceneIdx": 2,
+    "recordedAt": "2026-12-30T18:33:27.590Z",
+    "durationSec": 11.501,
+    "preset": "studio",
+    "appliedFilters": [
+      "High-Pass Rumble & Room-Mud Cut (85Hz / 280Hz)",
+      "FFT Noise Reduction (-25 dB floor)",
+      "Vocal Clarity & Presence EQ (+3.5dB @ 3.2kHz)",
+      "Vocal Dynamics Compressor (3.5:1)",
+      "Auto Leading/Trailing Silence Trim",
+      "Broadcast Loudness Normalization (-16 LUFS)"
+    ]
+  },
+  "s28-3": {
+    "sceneKey": "s28-3",
+    "sessionId": 28,
+    "sceneIdx": 3,
+    "recordedAt": "2026-12-30T18:33:27.590Z",
+    "durationSec": 9.147,
+    "preset": "studio",
+    "appliedFilters": [
+      "High-Pass Rumble & Room-Mud Cut (85Hz / 280Hz)",
+      "FFT Noise Reduction (-25 dB floor)",
+      "Vocal Clarity & Presence EQ (+3.5dB @ 3.2kHz)",
+      "Vocal Dynamics Compressor (3.5:1)",
+      "Auto Leading/Trailing Silence Trim",
+      "Broadcast Loudness Normalization (-16 LUFS)"
+    ]
+  },
+  "s29-0": {
+    "sceneKey": "s29-0",
+    "sessionId": 29,
+    "sceneIdx": 0,
+    "recordedAt": "2026-12-30T18:33:27.590Z",
+    "durationSec": 9.312,
+    "preset": "studio",
+    "appliedFilters": [
+      "High-Pass Rumble & Room-Mud Cut (85Hz / 280Hz)",
+      "FFT Noise Reduction (-25 dB floor)",
+      "Vocal Clarity & Presence EQ (+3.5dB @ 3.2kHz)",
+      "Vocal Dynamics Compressor (3.5:1)",
+      "Auto Leading/Trailing Silence Trim",
+      "Broadcast Loudness Normalization (-16 LUFS)"
+    ]
+  },
+  "s29-1": {
+    "sceneKey": "s29-1",
+    "sessionId": 29,
+    "sceneIdx": 1,
+    "recordedAt": "2026-12-30T18:33:27.590Z",
+    "durationSec": 10.7,
+    "preset": "studio",
+    "appliedFilters": [
+      "High-Pass Rumble & Room-Mud Cut (85Hz / 280Hz)",
+      "FFT Noise Reduction (-25 dB floor)",
+      "Vocal Clarity & Presence EQ (+3.5dB @ 3.2kHz)",
+      "Vocal Dynamics Compressor (3.5:1)",
+      "Auto Leading/Trailing Silence Trim",
+      "Broadcast Loudness Normalization (-16 LUFS)"
+    ]
+  },
+  "s29-2": {
+    "sceneKey": "s29-2",
+    "sessionId": 29,
+    "sceneIdx": 2,
+    "recordedAt": "2026-12-30T18:33:27.590Z",
+    "durationSec": 15.577,
+    "preset": "studio",
+    "appliedFilters": [
+      "High-Pass Rumble & Room-Mud Cut (85Hz / 280Hz)",
+      "FFT Noise Reduction (-25 dB floor)",
+      "Vocal Clarity & Presence EQ (+3.5dB @ 3.2kHz)",
+      "Vocal Dynamics Compressor (3.5:1)",
+      "Auto Leading/Trailing Silence Trim",
+      "Broadcast Loudness Normalization (-16 LUFS)"
+    ]
+  },
+  "s29-3": {
+    "sceneKey": "s29-3",
+    "sessionId": 29,
+    "sceneIdx": 3,
+    "recordedAt": "2026-12-30T18:33:27.590Z",
+    "durationSec": 7.793,
+    "preset": "studio",
+    "appliedFilters": [
+      "High-Pass Rumble & Room-Mud Cut (85Hz / 280Hz)",
+      "FFT Noise Reduction (-25 dB floor)",
+      "Vocal Clarity & Presence EQ (+3.5dB @ 3.2kHz)",
+      "Vocal Dynamics Compressor (3.5:1)",
+      "Auto Leading/Trailing Silence Trim",
+      "Broadcast Loudness Normalization (-16 LUFS)"
+    ]
+  },
+  "s30-0": {
+    "sceneKey": "s30-0",
+    "sessionId": 30,
+    "sceneIdx": 0,
+    "recordedAt": "2026-12-30T18:33:27.590Z",
+    "durationSec": 10.353,
+    "preset": "studio",
+    "appliedFilters": [
+      "High-Pass Rumble & Room-Mud Cut (85Hz / 280Hz)",
+      "FFT Noise Reduction (-25 dB floor)",
+      "Vocal Clarity & Presence EQ (+3.5dB @ 3.2kHz)",
+      "Vocal Dynamics Compressor (3.5:1)",
+      "Auto Leading/Trailing Silence Trim",
+      "Broadcast Loudness Normalization (-16 LUFS)"
+    ]
+  },
+  "s30-1": {
+    "sceneKey": "s30-1",
+    "sessionId": 30,
+    "sceneIdx": 1,
+    "recordedAt": "2026-12-30T18:33:27.590Z",
+    "durationSec": 10.073,
+    "preset": "studio",
+    "appliedFilters": [
+      "High-Pass Rumble & Room-Mud Cut (85Hz / 280Hz)",
+      "FFT Noise Reduction (-25 dB floor)",
+      "Vocal Clarity & Presence EQ (+3.5dB @ 3.2kHz)",
+      "Vocal Dynamics Compressor (3.5:1)",
+      "Auto Leading/Trailing Silence Trim",
+      "Broadcast Loudness Normalization (-16 LUFS)"
+    ]
+  },
+  "s30-2": {
+    "sceneKey": "s30-2",
+    "sessionId": 30,
+    "sceneIdx": 2,
+    "recordedAt": "2026-12-30T18:33:27.590Z",
+    "durationSec": 10.244,
+    "preset": "studio",
+    "appliedFilters": [
+      "High-Pass Rumble & Room-Mud Cut (85Hz / 280Hz)",
+      "FFT Noise Reduction (-25 dB floor)",
+      "Vocal Clarity & Presence EQ (+3.5dB @ 3.2kHz)",
+      "Vocal Dynamics Compressor (3.5:1)",
+      "Auto Leading/Trailing Silence Trim",
+      "Broadcast Loudness Normalization (-16 LUFS)"
+    ]
+  },
+  "s30-3": {
+    "sceneKey": "s30-3",
+    "sessionId": 30,
+    "sceneIdx": 3,
+    "recordedAt": "2026-12-30T18:33:27.590Z",
+    "durationSec": 7.746,
+    "preset": "studio",
+    "appliedFilters": [
+      "High-Pass Rumble & Room-Mud Cut (85Hz / 280Hz)",
+      "FFT Noise Reduction (-25 dB floor)",
+      "Vocal Clarity & Presence EQ (+3.5dB @ 3.2kHz)",
+      "Vocal Dynamics Compressor (3.5:1)",
+      "Auto Leading/Trailing Silence Trim",
+      "Broadcast Loudness Normalization (-16 LUFS)"
+    ]
+  },
+  "s31-0": {
+    "sceneKey": "s31-0",
+    "sessionId": 31,
+    "sceneIdx": 0,
+    "recordedAt": "2026-12-30T18:33:27.590Z",
+    "durationSec": 8.767,
+    "preset": "studio",
+    "appliedFilters": [
+      "High-Pass Rumble & Room-Mud Cut (85Hz / 280Hz)",
+      "FFT Noise Reduction (-25 dB floor)",
+      "Vocal Clarity & Presence EQ (+3.5dB @ 3.2kHz)",
+      "Vocal Dynamics Compressor (3.5:1)",
+      "Auto Leading/Trailing Silence Trim",
+      "Broadcast Loudness Normalization (-16 LUFS)"
+    ]
+  },
+  "s31-1": {
+    "sceneKey": "s31-1",
+    "sessionId": 31,
+    "sceneIdx": 1,
+    "recordedAt": "2026-12-30T18:33:27.590Z",
+    "durationSec": 10.158,
+    "preset": "studio",
+    "appliedFilters": [
+      "High-Pass Rumble & Room-Mud Cut (85Hz / 280Hz)",
+      "FFT Noise Reduction (-25 dB floor)",
+      "Vocal Clarity & Presence EQ (+3.5dB @ 3.2kHz)",
+      "Vocal Dynamics Compressor (3.5:1)",
+      "Auto Leading/Trailing Silence Trim",
+      "Broadcast Loudness Normalization (-16 LUFS)"
+    ]
+  },
+  "s31-2": {
+    "sceneKey": "s31-2",
+    "sessionId": 31,
+    "sceneIdx": 2,
+    "recordedAt": "2026-12-30T18:33:27.590Z",
+    "durationSec": 10.006,
+    "preset": "studio",
+    "appliedFilters": [
+      "High-Pass Rumble & Room-Mud Cut (85Hz / 280Hz)",
+      "FFT Noise Reduction (-25 dB floor)",
+      "Vocal Clarity & Presence EQ (+3.5dB @ 3.2kHz)",
+      "Vocal Dynamics Compressor (3.5:1)",
+      "Auto Leading/Trailing Silence Trim",
+      "Broadcast Loudness Normalization (-16 LUFS)"
+    ]
+  },
+  "s31-3": {
+    "sceneKey": "s31-3",
+    "sessionId": 31,
+    "sceneIdx": 3,
+    "recordedAt": "2026-12-30T18:33:27.590Z",
+    "durationSec": 6.442,
+    "preset": "studio",
+    "appliedFilters": [
+      "High-Pass Rumble & Room-Mud Cut (85Hz / 280Hz)",
+      "FFT Noise Reduction (-25 dB floor)",
+      "Vocal Clarity & Presence EQ (+3.5dB @ 3.2kHz)",
+      "Vocal Dynamics Compressor (3.5:1)",
+      "Auto Leading/Trailing Silence Trim",
+      "Broadcast Loudness Normalization (-16 LUFS)"
+    ]
+  },
+  "s32-0": {
+    "sceneKey": "s32-0",
+    "sessionId": 32,
+    "sceneIdx": 0,
+    "recordedAt": "2026-12-30T18:33:27.590Z",
+    "durationSec": 9.335,
+    "preset": "studio",
+    "appliedFilters": [
+      "High-Pass Rumble & Room-Mud Cut (85Hz / 280Hz)",
+      "FFT Noise Reduction (-25 dB floor)",
+      "Vocal Clarity & Presence EQ (+3.5dB @ 3.2kHz)",
+      "Vocal Dynamics Compressor (3.5:1)",
+      "Auto Leading/Trailing Silence Trim",
+      "Broadcast Loudness Normalization (-16 LUFS)"
+    ]
+  },
+  "s32-1": {
+    "sceneKey": "s32-1",
+    "sessionId": 32,
+    "sceneIdx": 1,
+    "recordedAt": "2026-12-30T18:33:27.590Z",
+    "durationSec": 8.546,
+    "preset": "studio",
+    "appliedFilters": [
+      "High-Pass Rumble & Room-Mud Cut (85Hz / 280Hz)",
+      "FFT Noise Reduction (-25 dB floor)",
+      "Vocal Clarity & Presence EQ (+3.5dB @ 3.2kHz)",
+      "Vocal Dynamics Compressor (3.5:1)",
+      "Auto Leading/Trailing Silence Trim",
+      "Broadcast Loudness Normalization (-16 LUFS)"
+    ]
+  },
+  "s32-2": {
+    "sceneKey": "s32-2",
+    "sessionId": 32,
+    "sceneIdx": 2,
+    "recordedAt": "2026-12-30T18:33:27.590Z",
+    "durationSec": 10.807,
+    "preset": "studio",
+    "appliedFilters": [
+      "High-Pass Rumble & Room-Mud Cut (85Hz / 280Hz)",
+      "FFT Noise Reduction (-25 dB floor)",
+      "Vocal Clarity & Presence EQ (+3.5dB @ 3.2kHz)",
+      "Vocal Dynamics Compressor (3.5:1)",
+      "Auto Leading/Trailing Silence Trim",
+      "Broadcast Loudness Normalization (-16 LUFS)"
+    ]
+  },
+  "s32-3": {
+    "sceneKey": "s32-3",
+    "sessionId": 32,
+    "sceneIdx": 3,
+    "recordedAt": "2026-12-30T18:33:27.590Z",
+    "durationSec": 6.864,
+    "preset": "studio",
+    "appliedFilters": [
+      "High-Pass Rumble & Room-Mud Cut (85Hz / 280Hz)",
+      "FFT Noise Reduction (-25 dB floor)",
+      "Vocal Clarity & Presence EQ (+3.5dB @ 3.2kHz)",
+      "Vocal Dynamics Compressor (3.5:1)",
+      "Auto Leading/Trailing Silence Trim",
+      "Broadcast Loudness Normalization (-16 LUFS)"
+    ]
+  },
+  "s33-0": {
+    "sceneKey": "s33-0",
+    "sessionId": 33,
+    "sceneIdx": 0,
+    "recordedAt": "2026-12-30T18:33:27.590Z",
+    "durationSec": 9.255,
+    "preset": "studio",
+    "appliedFilters": [
+      "High-Pass Rumble & Room-Mud Cut (85Hz / 280Hz)",
+      "FFT Noise Reduction (-25 dB floor)",
+      "Vocal Clarity & Presence EQ (+3.5dB @ 3.2kHz)",
+      "Vocal Dynamics Compressor (3.5:1)",
+      "Auto Leading/Trailing Silence Trim",
+      "Broadcast Loudness Normalization (-16 LUFS)"
+    ]
+  },
+  "s33-1": {
+    "sceneKey": "s33-1",
+    "sessionId": 33,
+    "sceneIdx": 1,
+    "recordedAt": "2026-12-30T18:33:27.590Z",
+    "durationSec": 10.796,
+    "preset": "studio",
+    "appliedFilters": [
+      "High-Pass Rumble & Room-Mud Cut (85Hz / 280Hz)",
+      "FFT Noise Reduction (-25 dB floor)",
+      "Vocal Clarity & Presence EQ (+3.5dB @ 3.2kHz)",
+      "Vocal Dynamics Compressor (3.5:1)",
+      "Auto Leading/Trailing Silence Trim",
+      "Broadcast Loudness Normalization (-16 LUFS)"
+    ]
+  },
+  "s33-2": {
+    "sceneKey": "s33-2",
+    "sessionId": 33,
+    "sceneIdx": 2,
+    "recordedAt": "2026-12-30T18:33:27.590Z",
+    "durationSec": 9.944,
+    "preset": "studio",
+    "appliedFilters": [
+      "High-Pass Rumble & Room-Mud Cut (85Hz / 280Hz)",
+      "FFT Noise Reduction (-25 dB floor)",
+      "Vocal Clarity & Presence EQ (+3.5dB @ 3.2kHz)",
+      "Vocal Dynamics Compressor (3.5:1)",
+      "Auto Leading/Trailing Silence Trim",
+      "Broadcast Loudness Normalization (-16 LUFS)"
+    ]
+  },
+  "s33-3": {
+    "sceneKey": "s33-3",
+    "sessionId": 33,
+    "sceneIdx": 3,
+    "recordedAt": "2026-12-30T18:33:27.590Z",
+    "durationSec": 9.798,
+    "preset": "studio",
+    "appliedFilters": [
+      "High-Pass Rumble & Room-Mud Cut (85Hz / 280Hz)",
+      "FFT Noise Reduction (-25 dB floor)",
+      "Vocal Clarity & Presence EQ (+3.5dB @ 3.2kHz)",
+      "Vocal Dynamics Compressor (3.5:1)",
+      "Auto Leading/Trailing Silence Trim",
+      "Broadcast Loudness Normalization (-16 LUFS)"
+    ]
+  },
+  "s34-0": {
+    "sceneKey": "s34-0",
+    "sessionId": 34,
+    "sceneIdx": 0,
+    "recordedAt": "2026-12-30T18:33:27.590Z",
+    "durationSec": 10.459,
+    "preset": "studio",
+    "appliedFilters": [
+      "High-Pass Rumble & Room-Mud Cut (85Hz / 280Hz)",
+      "FFT Noise Reduction (-25 dB floor)",
+      "Vocal Clarity & Presence EQ (+3.5dB @ 3.2kHz)",
+      "Vocal Dynamics Compressor (3.5:1)",
+      "Auto Leading/Trailing Silence Trim",
+      "Broadcast Loudness Normalization (-16 LUFS)"
+    ]
+  },
+  "s34-1": {
+    "sceneKey": "s34-1",
+    "sessionId": 34,
+    "sceneIdx": 1,
+    "recordedAt": "2026-12-30T18:33:27.590Z",
+    "durationSec": 9.748,
+    "preset": "studio",
+    "appliedFilters": [
+      "High-Pass Rumble & Room-Mud Cut (85Hz / 280Hz)",
+      "FFT Noise Reduction (-25 dB floor)",
+      "Vocal Clarity & Presence EQ (+3.5dB @ 3.2kHz)",
+      "Vocal Dynamics Compressor (3.5:1)",
+      "Auto Leading/Trailing Silence Trim",
+      "Broadcast Loudness Normalization (-16 LUFS)"
+    ]
+  },
+  "s34-2": {
+    "sceneKey": "s34-2",
+    "sessionId": 34,
+    "sceneIdx": 2,
+    "recordedAt": "2026-12-30T18:33:27.590Z",
+    "durationSec": 10.348,
+    "preset": "studio",
+    "appliedFilters": [
+      "High-Pass Rumble & Room-Mud Cut (85Hz / 280Hz)",
+      "FFT Noise Reduction (-25 dB floor)",
+      "Vocal Clarity & Presence EQ (+3.5dB @ 3.2kHz)",
+      "Vocal Dynamics Compressor (3.5:1)",
+      "Auto Leading/Trailing Silence Trim",
+      "Broadcast Loudness Normalization (-16 LUFS)"
+    ]
+  },
+  "s34-3": {
+    "sceneKey": "s34-3",
+    "sessionId": 34,
+    "sceneIdx": 3,
+    "recordedAt": "2026-12-30T18:33:27.590Z",
+    "durationSec": 7.491,
+    "preset": "studio",
+    "appliedFilters": [
+      "High-Pass Rumble & Room-Mud Cut (85Hz / 280Hz)",
+      "FFT Noise Reduction (-25 dB floor)",
+      "Vocal Clarity & Presence EQ (+3.5dB @ 3.2kHz)",
+      "Vocal Dynamics Compressor (3.5:1)",
+      "Auto Leading/Trailing Silence Trim",
+      "Broadcast Loudness Normalization (-16 LUFS)"
+    ]
+  },
+  "s35-0": {
+    "sceneKey": "s35-0",
+    "sessionId": 35,
+    "sceneIdx": 0,
+    "recordedAt": "2026-12-30T18:33:27.590Z",
+    "durationSec": 11.377,
+    "preset": "studio",
+    "appliedFilters": [
+      "High-Pass Rumble & Room-Mud Cut (85Hz / 280Hz)",
+      "FFT Noise Reduction (-25 dB floor)",
+      "Vocal Clarity & Presence EQ (+3.5dB @ 3.2kHz)",
+      "Vocal Dynamics Compressor (3.5:1)",
+      "Auto Leading/Trailing Silence Trim",
+      "Broadcast Loudness Normalization (-16 LUFS)"
+    ]
+  },
+  "s35-1": {
+    "sceneKey": "s35-1",
+    "sessionId": 35,
+    "sceneIdx": 1,
+    "recordedAt": "2026-12-30T18:33:27.590Z",
+    "durationSec": 10.15,
+    "preset": "studio",
+    "appliedFilters": [
+      "High-Pass Rumble & Room-Mud Cut (85Hz / 280Hz)",
+      "FFT Noise Reduction (-25 dB floor)",
+      "Vocal Clarity & Presence EQ (+3.5dB @ 3.2kHz)",
+      "Vocal Dynamics Compressor (3.5:1)",
+      "Auto Leading/Trailing Silence Trim",
+      "Broadcast Loudness Normalization (-16 LUFS)"
+    ]
+  },
+  "s35-2": {
+    "sceneKey": "s35-2",
+    "sessionId": 35,
+    "sceneIdx": 2,
+    "recordedAt": "2026-12-30T18:33:27.590Z",
+    "durationSec": 10.343,
+    "preset": "studio",
+    "appliedFilters": [
+      "High-Pass Rumble & Room-Mud Cut (85Hz / 280Hz)",
+      "FFT Noise Reduction (-25 dB floor)",
+      "Vocal Clarity & Presence EQ (+3.5dB @ 3.2kHz)",
+      "Vocal Dynamics Compressor (3.5:1)",
+      "Auto Leading/Trailing Silence Trim",
+      "Broadcast Loudness Normalization (-16 LUFS)"
+    ]
+  },
+  "s35-3": {
+    "sceneKey": "s35-3",
+    "sessionId": 35,
+    "sceneIdx": 3,
+    "recordedAt": "2026-12-30T18:33:27.590Z",
+    "durationSec": 9.742,
+    "preset": "studio",
+    "appliedFilters": [
+      "High-Pass Rumble & Room-Mud Cut (85Hz / 280Hz)",
+      "FFT Noise Reduction (-25 dB floor)",
+      "Vocal Clarity & Presence EQ (+3.5dB @ 3.2kHz)",
+      "Vocal Dynamics Compressor (3.5:1)",
+      "Auto Leading/Trailing Silence Trim",
+      "Broadcast Loudness Normalization (-16 LUFS)"
+    ]
+  },
+  "s36-0": {
+    "sceneKey": "s36-0",
+    "sessionId": 36,
+    "sceneIdx": 0,
+    "recordedAt": "2026-12-30T18:33:27.590Z",
+    "durationSec": 10.251,
+    "preset": "studio",
+    "appliedFilters": [
+      "High-Pass Rumble & Room-Mud Cut (85Hz / 280Hz)",
+      "FFT Noise Reduction (-25 dB floor)",
+      "Vocal Clarity & Presence EQ (+3.5dB @ 3.2kHz)",
+      "Vocal Dynamics Compressor (3.5:1)",
+      "Auto Leading/Trailing Silence Trim",
+      "Broadcast Loudness Normalization (-16 LUFS)"
+    ]
+  },
+  "s36-1": {
+    "sceneKey": "s36-1",
+    "sessionId": 36,
+    "sceneIdx": 1,
+    "recordedAt": "2026-12-30T18:33:27.590Z",
+    "durationSec": 9.639,
+    "preset": "studio",
+    "appliedFilters": [
+      "High-Pass Rumble & Room-Mud Cut (85Hz / 280Hz)",
+      "FFT Noise Reduction (-25 dB floor)",
+      "Vocal Clarity & Presence EQ (+3.5dB @ 3.2kHz)",
+      "Vocal Dynamics Compressor (3.5:1)",
+      "Auto Leading/Trailing Silence Trim",
+      "Broadcast Loudness Normalization (-16 LUFS)"
+    ]
+  },
+  "s36-2": {
+    "sceneKey": "s36-2",
+    "sessionId": 36,
+    "sceneIdx": 2,
+    "recordedAt": "2026-12-30T18:33:27.590Z",
+    "durationSec": 7.938,
+    "preset": "studio",
+    "appliedFilters": [
+      "High-Pass Rumble & Room-Mud Cut (85Hz / 280Hz)",
+      "FFT Noise Reduction (-25 dB floor)",
+      "Vocal Clarity & Presence EQ (+3.5dB @ 3.2kHz)",
+      "Vocal Dynamics Compressor (3.5:1)",
+      "Auto Leading/Trailing Silence Trim",
+      "Broadcast Loudness Normalization (-16 LUFS)"
+    ]
+  },
+  "s36-3": {
+    "sceneKey": "s36-3",
+    "sessionId": 36,
+    "sceneIdx": 3,
+    "recordedAt": "2026-12-30T18:33:27.590Z",
+    "durationSec": 4.135,
+    "preset": "studio",
+    "appliedFilters": [
+      "High-Pass Rumble & Room-Mud Cut (85Hz / 280Hz)",
+      "FFT Noise Reduction (-25 dB floor)",
+      "Vocal Clarity & Presence EQ (+3.5dB @ 3.2kHz)",
+      "Vocal Dynamics Compressor (3.5:1)",
+      "Auto Leading/Trailing Silence Trim",
+      "Broadcast Loudness Normalization (-16 LUFS)"
+    ]
+  }
+}

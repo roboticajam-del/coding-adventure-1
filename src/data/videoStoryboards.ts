@@ -21,6 +21,8 @@ export interface SessionVideoStoryboard {
   scenes: VideoScene[];
 }
 
+export const AUDIO_ASSET_VERSION = 'v3-andrew-aligned-20261230';
+
 export const SESSION_VIDEOS: Record<number, SessionVideoStoryboard> = {
   ...SESSION_VIDEOS_PART_1,
   ...SESSION_VIDEOS_PART_2,

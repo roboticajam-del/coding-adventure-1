@@ -362,7 +362,7 @@ export const SessionView: React.FC<SessionViewProps> = ({
       {/* TAB 1: LESSON & GOALS */}
       {activeTab === 'lesson' && (
         <div style={{ display: 'flex', flexDirection: 'column', gap: 16 }}>
-          <ConceptVideoPlayer sessionId={session.id} />
+          <ConceptVideoPlayer sessionId={session.id} isAdmin={role === 'tutor'} />
 
           <div className="card">
             <h3 style={{ marginTop: 0, marginBottom: 10 }}>Learning Goals</h3>
